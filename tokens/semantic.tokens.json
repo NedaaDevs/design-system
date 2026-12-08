@@ -1,0 +1,512 @@
+{
+  "color": {
+    "ground": {
+      "value": null,
+      "description": "The opaque colour under the sky. Never the visible background of a page on its own."
+    },
+    "ink": {
+      "value": null,
+      "description": "Body text and icons."
+    },
+    "ink-muted": {
+      "value": null,
+      "description": "Secondary text on a surface."
+    },
+    "ink-muted-on-sky": {
+      "value": null,
+      "description": "Secondary text set straight on the sky, where ink-muted loses contrast."
+    },
+    "ink-on-accent": {
+      "value": null,
+      "description": "A label on an accent fill: the sky's own colour."
+    },
+    "accent": {
+      "value": null,
+      "description": "The primary action's fill, chosen states, the next-prayer ring."
+    },
+    "accent-text": {
+      "value": null,
+      "description": "The accent for words: links and accent labels."
+    },
+    "accent-soft": {
+      "value": null,
+      "description": "An opaque, pale accent fill."
+    },
+    "accent-tint": {
+      "value": null,
+      "description": "An accent pill's fill and the chosen tab's pill."
+    },
+    "accent-edge": {
+      "value": null,
+      "description": "The outline of a chosen pill: the accent at half strength."
+    },
+    "accent-line": {
+      "value": null,
+      "description": "A faint accent ring, such as round a hero icon."
+    },
+    "accent-ring": {
+      "value": null,
+      "description": "The 1px ring inside the card that matters now."
+    },
+    "accent-glow": {
+      "value": null,
+      "description": "The colour of the one glow on a screen."
+    },
+    "surface": {
+      "value": null,
+      "description": "A resting card or list group: glass over the sky."
+    },
+    "surface-quiet": {
+      "value": null,
+      "description": "A card thinner than surface, for a list of equal items."
+    },
+    "surface-float": {
+      "value": null,
+      "description": "Floating material: a bar, toast, floating control or sheet header."
+    },
+    "surface-raised": {
+      "value": null,
+      "description": "An opaque sheet or bar; nothing shows through."
+    },
+    "surface-field": {
+      "value": null,
+      "description": "An input's fill."
+    },
+    "surface-lifted": {
+      "value": null,
+      "description": "A row or field lifted inside a sheet."
+    },
+    "surface-lifted-soft": {
+      "value": null,
+      "description": "A softer lifted row inside a sheet."
+    },
+    "panel": {
+      "value": null,
+      "description": "A panel nested inside a sheet."
+    },
+    "bar": {
+      "value": null,
+      "description": "The tab bar's material; the same value as surface-float."
+    },
+    "highlight": {
+      "value": null,
+      "description": "The 1px inner top edge of a glass surface that catches light."
+    },
+    "hairline": {
+      "value": null,
+      "description": "Row separators and inset rings on resting surfaces."
+    },
+    "border": {
+      "value": null,
+      "description": "The edge of the compact segmented choice. An input's edge is field-border."
+    },
+    "focus": {
+      "value": null,
+      "description": "The keyboard focus ring."
+    },
+    "pressed": {
+      "value": null,
+      "description": "The wash on a pressed row."
+    },
+    "quiet-tint": {
+      "value": null,
+      "description": "A quiet pill's fill and a sunken segmented track."
+    },
+    "tile": {
+      "value": null,
+      "description": "The tinted square behind a row's glyph."
+    },
+    "track": {
+      "value": null,
+      "description": "A switch track while off."
+    },
+    "handle": {
+      "value": null,
+      "description": "A sheet's drag handle."
+    },
+    "thumb": {
+      "value": null,
+      "description": "A switch thumb."
+    },
+    "trail": {
+      "value": null,
+      "description": "The rim of the sun's or moon's path."
+    },
+    "scrim": {
+      "value": null,
+      "description": "The page dimmed behind a sheet or dialog."
+    },
+    "shadow": {
+      "value": null,
+      "description": "The hue every shadow is drawn in."
+    },
+    "success": {
+      "value": null,
+      "description": "A success glyph or fill. Never the only sign of the state."
+    },
+    "success-tint": {
+      "value": null,
+      "description": "A success glyph tile's fill."
+    },
+    "warn": {
+      "value": null,
+      "description": "A warning glyph or fill. Not a text colour on the day theme."
+    },
+    "warn-tint": {
+      "value": null,
+      "description": "A warning pill's or glyph tile's fill."
+    },
+    "danger": {
+      "value": null,
+      "description": "A danger glyph, ring or label on glass."
+    },
+    "danger-tint": {
+      "value": null,
+      "description": "A danger glyph tile's fill."
+    },
+    "danger-edge": {
+      "value": null,
+      "description": "A danger note's outline: danger at half strength."
+    },
+    "skyline": {
+      "value": null,
+      "description": "The flat skyline drawn at the foot of the page sky."
+    },
+    "field-border": {
+      "value": null,
+      "description": "An input's edge: at least 3:1 against the field."
+    }
+  },
+  "sky": {
+    "plain": {
+      "value": null,
+      "description": "The ground of a screen: day sky by day, night sky by night."
+    },
+    "dawn": {
+      "value": null,
+      "description": "The sky between Fajr and sunrise."
+    },
+    "asr": {
+      "value": null,
+      "description": "The sky from Asr."
+    },
+    "maghrib": {
+      "value": null,
+      "description": "The sky from Maghrib."
+    },
+    "wide": {
+      "plain": {
+        "value": null,
+        "description": "The sky for wide pages with text on it. Chosen with data-sky=\"wide\"."
+      },
+      "dawn": {
+        "value": null,
+        "description": "The wide-page sky between Fajr and sunrise."
+      },
+      "asr": {
+        "value": null,
+        "description": "The wide-page sky from Asr."
+      },
+      "maghrib": {
+        "value": null,
+        "description": "The wide-page sky from Maghrib."
+      }
+    }
+  },
+  "shadow": {
+    "e1": {
+      "value": null,
+      "description": "A resting card lifted off the sky."
+    },
+    "e2": {
+      "value": null,
+      "description": "Floating material: a bar, toast or floating control."
+    },
+    "e3": {
+      "value": null,
+      "description": "A sheet rising from the bottom edge; the shadow falls upward."
+    },
+    "contact": {
+      "value": null,
+      "description": "A thumb or indicator lifted inside a track."
+    },
+    "glow-card": {
+      "value": null,
+      "description": "The accent glow under the card that matters now."
+    },
+    "glow-button": {
+      "value": null,
+      "description": "The accent glow under the primary button."
+    }
+  },
+  "space": {
+    "tight": {
+      "value": "{space.1}",
+      "description": "Between parts that read as one, such as an icon and its count."
+    },
+    "inline": {
+      "value": "{space.2}",
+      "description": "Between items in a row."
+    },
+    "stack": {
+      "value": "{space.3}",
+      "description": "Between stacked items in a group."
+    },
+    "group": {
+      "value": "{space.4}",
+      "description": "Between groups."
+    },
+    "card-pad": {
+      "value": "{space.4}",
+      "description": "Inside a card."
+    },
+    "screen": {
+      "value": "{space.5}",
+      "description": "The page's inline margin."
+    },
+    "hero-gap": {
+      "value": "{space.hero-gap}",
+      "description": "Below a hero."
+    },
+    "section": {
+      "value": "{space.6}",
+      "description": "Between sections."
+    },
+    "inset-control-block": {
+      "value": "{space.1}",
+      "description": "Block padding inside a button. origin/v3:src/components/ui/button/index.tsx size.md paddingVertical."
+    },
+    "inset-control-inline": {
+      "value": "{space.5}",
+      "description": "Inline padding inside a default button. origin/v3:src/components/ui/button/index.tsx size.md paddingHorizontal."
+    },
+    "inset-control-inline-lg": {
+      "value": "{space.6}",
+      "description": "Inline padding inside a large button. origin/v3:src/components/ui/button/index.tsx size.lg paddingHorizontal."
+    },
+    "inset-row-block": {
+      "value": "{space.2-5}",
+      "description": "Block padding inside a list row. DESIGN.md list-row padding."
+    },
+    "inset-row-inline": {
+      "value": "{space.3-5}",
+      "description": "Inline padding inside a list row. DESIGN.md list-row padding."
+    },
+    "gutter-wide": {
+      "value": "{space.16}",
+      "description": "The page's inline margin at its widest, and the gap between a page's two columns."
+    },
+    "screen-block": {
+      "value": "{space.20}",
+      "description": "Block padding of a section that fills the screen."
+    }
+  },
+  "size": {
+    "target": {
+      "value": "{size.target}",
+      "description": "The smallest touch or click target."
+    },
+    "target-tab": {
+      "value": "{size.target-tab}",
+      "description": "A tab bar's or header's height."
+    },
+    "control": {
+      "value": "{size.button-default}",
+      "description": "A default button's height."
+    },
+    "control-lg": {
+      "value": "{size.14}",
+      "description": "A large button's height, for sticky action bars."
+    },
+    "row": {
+      "value": "{size.14}",
+      "description": "A list row's minimum height. DESIGN.md list-row height."
+    },
+    "focus-width": {
+      "value": "{size.0-5}",
+      "description": "The keyboard focus ring's width. The app draws no keyboard focus ring, so this value is the web's own and awaits the owner's approval."
+    },
+    "column": {
+      "value": "{width.column}",
+      "description": "The widest a column of content runs."
+    },
+    "page": {
+      "value": "{width.page}",
+      "description": "The widest a website page's content runs."
+    },
+    "shot-framed": {
+      "value": "{width.shot-framed}",
+      "description": "The widest a framed phone screenshot runs."
+    }
+  },
+  "radius": {
+    "chip": {
+      "value": "{radius.8}",
+      "description": "Small icons and stepper buttons."
+    },
+    "control": {
+      "value": "{radius.12}",
+      "description": "Buttons, inputs and tabs."
+    },
+    "card": {
+      "value": "{radius.16}",
+      "description": "Cards, rows and list groups."
+    },
+    "sheet": {
+      "value": "{radius.18}",
+      "description": "Sheets and state panels."
+    },
+    "hero": {
+      "value": "{radius.24}",
+      "description": "Place heroes, occasion cards and screenshots."
+    },
+    "pill": {
+      "value": "{radius.999}",
+      "description": "Switches, pills, progress tracks and the tab bar."
+    }
+  },
+  "type": {
+    "display": {
+      "size": {
+        "value": "{font.size.10-5}",
+        "description": "A page's single largest moment."
+      },
+      "weight": {
+        "value": "{font.weight.semibold}"
+      }
+    },
+    "figure": {
+      "size": {
+        "value": "{font.size.8-5}",
+        "description": "A time or count that is the point of its card."
+      },
+      "weight": {
+        "value": "{font.weight.semibold}"
+      }
+    },
+    "heading": {
+      "size": {
+        "value": "{font.size.7-5}",
+        "description": "A page or section title."
+      },
+      "weight": {
+        "value": "{font.weight.bold}"
+      }
+    },
+    "headline": {
+      "size": {
+        "value": "{font.size.6-5}",
+        "description": "A card or sheet title."
+      },
+      "weight": {
+        "value": "{font.weight.semibold}"
+      }
+    },
+    "body": {
+      "size": {
+        "value": "{font.size.4}",
+        "description": "Reading text."
+      },
+      "weight": {
+        "value": "{font.weight.regular}"
+      }
+    },
+    "label": {
+      "size": {
+        "value": "{font.size.3-75}",
+        "description": "Button labels and row names."
+      },
+      "weight": {
+        "value": "{font.weight.semibold}"
+      }
+    },
+    "helper": {
+      "size": {
+        "value": "{font.size.2-75}",
+        "description": "A row's state, captions and hints."
+      },
+      "weight": {
+        "value": "{font.weight.medium}"
+      }
+    },
+    "page-title": {
+      "size": {
+        "value": "{font.size.page-title}",
+        "description": "A full-screen section's title on a website page. The upper end of a fluid size that starts at heading."
+      },
+      "weight": {
+        "value": "{font.weight.bold}"
+      }
+    },
+    "page-display": {
+      "size": {
+        "value": "{font.size.page-display}",
+        "description": "The first screen's headline on a website page. The upper end of a fluid size that starts at display."
+      },
+      "weight": {
+        "value": "{font.weight.bold}"
+      }
+    }
+  },
+  "motion": {
+    "press": {
+      "value": "{duration.press}",
+      "description": "A press dims the control this fast."
+    },
+    "quick": {
+      "value": "{duration.quick}",
+      "description": "A small change in place, such as a colour."
+    },
+    "settle": {
+      "value": "{duration.settle}",
+      "description": "A surface settling or leaving."
+    },
+    "gentle": {
+      "value": "{duration.gentle}"
+    },
+    "dissolve": {
+      "value": "{duration.dissolve}",
+      "description": "A theme change."
+    },
+    "sky": {
+      "value": "{duration.sky}",
+      "description": "One sky crossfading into the next."
+    },
+    "reduced-fade": {
+      "value": "{duration.reduced-fade}",
+      "description": "What replaces a movement when motion is reduced."
+    },
+    "ease-sheet": {
+      "value": "{easing.sheet}"
+    },
+    "ease-in-out": {
+      "value": "{easing.in-out}"
+    }
+  },
+  "opacity": {
+    "pressed": {
+      "value": "{opacity.pressed}"
+    },
+    "disabled": {
+      "value": "{opacity.disabled}"
+    },
+    "behind-text": {
+      "value": "{opacity.body-behind-text}",
+      "description": "Stars, or a sun or moon, where text may cross them."
+    }
+  },
+  "blur": {
+    "float": {
+      "value": "{blur.float}"
+    },
+    "sheet": {
+      "value": "{blur.sheet}"
+    }
+  },
+  "breakpoint": {
+    "expanded": {
+      "value": "{breakpoint.expanded}",
+      "description": "Above this width a layout may use more than one column."
+    }
+  }
+}

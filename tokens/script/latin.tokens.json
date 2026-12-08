@@ -1,0 +1,25 @@
+{
+  "script": {
+    "name": "latin",
+    "languages": ["en", "ms"],
+    "description": "English and Malay. origin/v3:src/constants/Fonts.ts LATIN_FACES and FONT_MAPPINGS."
+  },
+  "font": {
+    "family": {
+      "value": "\"IBM Plex Sans\", \"IBM Plex Sans Arabic\", sans-serif",
+      "description": "origin/v3:src/constants/Fonts.ts LATIN_FACES. The Arabic face follows so an Arabic word inside Latin text keeps the family."
+    },
+    "letter-spacing": { "value": "{font.letter-spacing.none}" }
+  },
+  "line-height": {
+    "page-display": { "value": "1.05em", "description": "A fluid size cannot take a fixed line height. The website's own; awaiting the owner's approval." },
+    "page-title": { "value": "1.1em", "description": "A fluid size cannot take a fixed line height. The website's own; awaiting the owner's approval." },
+    "display": { "value": "{font.line-height.10-5}" },
+    "figure": { "value": "{font.line-height.8-5}" },
+    "heading": { "value": "{font.line-height.7-5}" },
+    "headline": { "value": "{font.line-height.6-5}" },
+    "body": { "value": "{font.line-height.4}" },
+    "label": { "value": "{font.line-height.3-75}" },
+    "helper": { "value": "{font.line-height.2-75}" }
+  }
+}

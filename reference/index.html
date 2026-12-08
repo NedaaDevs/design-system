@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light" data-sky="wide">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nedaa design system</title>
+    <link rel="stylesheet" href="../dist/tokens.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="reference.css" />
+    <script src="reference.js" defer></script>
+  </head>
+  <body class="nedaa-ground">
+    <a class="nedaa-skip nedaa-button" href="#main" data-i18n="skip">Skip to content</a>
+
+    <header class="nedaa-header">
+      <a class="nedaa-header__brand" href="#top" data-i18n="brand">Nedaa</a>
+      <nav class="nedaa-header__nav" data-i18n-label="navLabel" aria-label="Sections">
+        <a class="nedaa-link nedaa-link--quiet" href="#colour" aria-current="page" data-i18n="navColour">Colour</a>
+        <a class="nedaa-link nedaa-link--quiet" href="#type" data-i18n="navType">Type</a>
+        <a class="nedaa-link nedaa-link--quiet" href="#components" data-i18n="navComponents">Components</a>
+      </nav>
+    </header>
+
+    <main id="main" class="ref-main">
+      <section class="ref-intro" id="top">
+        <h1 class="ref-title" data-i18n="title">Nedaa design system</h1>
+        <p class="ref-lead" data-i18n="lead">Every colour, size and rule the app and the website share.</p>
+
+        <form class="ref-controls" aria-describedby="controls-note">
+          <fieldset class="ref-choice">
+            <legend data-i18n="time">Time</legend>
+            <label><input type="radio" name="brightness" value="light" checked /><span data-i18n="day">Day</span></label>
+            <label><input type="radio" name="brightness" value="dark" /><span data-i18n="night">Night</span></label>
+          </fieldset>
+          <fieldset class="ref-choice">
+            <legend data-i18n="sky">Sky</legend>
+            <label><input type="radio" name="phase" value="plain" checked /><span data-i18n="plain">Plain</span></label>
+            <label><input type="radio" name="phase" value="dawn" /><span data-i18n="dawn">Dawn</span></label>
+            <label><input type="radio" name="phase" value="asr" /><span data-i18n="asr">Asr</span></label>
+            <label><input type="radio" name="phase" value="maghrib" /><span data-i18n="maghrib">Maghrib</span></label>
+          </fieldset>
+          <fieldset class="ref-choice">
+            <legend data-i18n="language">Language</legend>
+            <label><input type="radio" name="lang" value="en" checked /><span lang="en">English</span></label>
+            <label><input type="radio" name="lang" value="ar" /><span lang="ar">العربية</span></label>
+          </fieldset>
+        </form>
+        <p class="ref-note" id="controls-note">
+          <span data-i18n="current">Showing</span> <code class="ref-code" id="current-theme">light</code>
+        </p>
+      </section>
+
+      <section class="ref-section" id="colour" aria-labelledby="colour-title">
+        <h2 class="ref-heading" id="colour-title" data-i18n="colourTitle">Colour roles</h2>
+        <p class="ref-text" data-i18n="colourText">Each role names a job, not a colour. Values change with the theme; the role stays.</p>
+        <div class="ref-swatches" id="swatches"></div>
+      </section>
+
+      <section class="ref-section" aria-labelledby="sky-title">
+        <h2 class="ref-heading" id="sky-title" data-i18n="skyTitle">The sky</h2>
+        <p class="ref-text" data-i18n="skyText">The page's ground is the sky at this hour. Surfaces float on it as glass; nothing opaque covers it.</p>
+        <div class="ref-skies">
+          <div class="ref-sky" data-phase="plain"><span data-i18n="plain">Plain</span></div>
+          <div class="ref-sky" data-phase="dawn"><span data-i18n="dawn">Dawn</span></div>
+          <div class="ref-sky" data-phase="asr"><span data-i18n="asr">Asr</span></div>
+          <div class="ref-sky" data-phase="maghrib"><span data-i18n="maghrib">Maghrib</span></div>
+        </div>
+      </section>
+
+      <section class="ref-section" id="type" aria-labelledby="type-title">
+        <h2 class="ref-heading" id="type-title" data-i18n="typeTitle">Type</h2>
+        <div class="ref-card ref-type">
+          <div class="ref-type-row" data-role="display"><code class="ref-code">display</code><span class="ref-sample" data-i18n="sampleTime">4:12</span></div>
+          <div class="ref-type-row" data-role="figure"><code class="ref-code">figure</code><span class="ref-sample" data-i18n="sampleCount">2 hours left</span></div>
+          <div class="ref-type-row" data-role="heading"><code class="ref-code">heading</code><span class="ref-sample" data-i18n="sampleHeading">Prayer times</span></div>
+          <div class="ref-type-row" data-role="headline"><code class="ref-code">headline</code><span class="ref-sample" data-i18n="sampleHeadline">The next prayer is Asr</span></div>
+          <div class="ref-type-row" data-role="body"><code class="ref-code">body</code><span class="ref-sample" data-i18n="sampleBody">Nedaa tells you when to pray, wherever you are, and reminds you the way you choose.</span></div>
+          <div class="ref-type-row" data-role="label"><code class="ref-code">label</code><span class="ref-sample" data-i18n="sampleLabel">Download Nedaa</span></div>
+          <div class="ref-type-row" data-role="helper"><code class="ref-code">helper</code><span class="ref-sample" data-i18n="sampleHelper">Times for Makkah</span></div>
+          <div class="ref-type-row" data-role="vowelled" lang="ar" dir="rtl"><code class="ref-code" dir="ltr">vowelled</code><span class="ref-sample">سُبْحَانَ اللَّهِ وَبِحَمْدِهِ</span></div>
+        </div>
+      </section>
+
+      <section class="ref-section" aria-labelledby="space-title">
+        <h2 class="ref-heading" id="space-title" data-i18n="spaceTitle">Space, size and shape</h2>
+        <div class="ref-grid-2">
+          <div class="ref-card" id="spaces"></div>
+          <div class="ref-card ref-radii" id="radii"></div>
+        </div>
+      </section>
+
+      <section class="ref-section" aria-labelledby="elevation-title">
+        <h2 class="ref-heading" id="elevation-title" data-i18n="elevationTitle">Elevation</h2>
+        <p class="ref-text" data-i18n="elevationText">Glass first, shadow second. Shadows mark what floats, not what rests.</p>
+        <div class="ref-elevations">
+          <div class="ref-lift" style="box-shadow: inset 0 1px 0 var(--nedaa-color-highlight), var(--nedaa-shadow-e1)"><code class="ref-code">e1</code></div>
+          <div class="ref-lift" style="box-shadow: inset 0 1px 0 var(--nedaa-color-highlight), var(--nedaa-shadow-e2)"><code class="ref-code">e2</code></div>
+          <div class="ref-lift" style="box-shadow: inset 0 1px 0 var(--nedaa-color-highlight), var(--nedaa-shadow-e3)"><code class="ref-code">e3</code></div>
+          <div class="ref-lift" style="box-shadow: inset 0 1px 0 var(--nedaa-color-highlight), var(--nedaa-shadow-glow-card)"><code class="ref-code">glow-card</code></div>
+        </div>
+      </section>
+
+      <section class="ref-section" id="components" aria-labelledby="components-title">
+        <h2 class="ref-heading" id="components-title" data-i18n="componentsTitle">Components</h2>
+
+        <h3 class="ref-subheading" data-i18n="buttons">Button</h3>
+        <div class="ref-row">
+          <a class="nedaa-button" href="#components" data-i18n="primary">Download Nedaa</a>
+          <button class="nedaa-button nedaa-button--outline" type="button" data-i18n="outline">See what's new</button>
+          <button class="nedaa-button nedaa-button--outline" type="button" disabled data-i18n="disabled">Not available</button>
+          <button class="nedaa-button nedaa-button--lg" type="button" data-i18n="large">Continue</button>
+        </div>
+
+        <h3 class="ref-subheading" data-i18n="links">Link</h3>
+        <div class="ref-row">
+          <a class="nedaa-link" href="#components" data-i18n="accentLink">How prayer times are calculated</a>
+          <a class="nedaa-link nedaa-link--quiet" href="#top" data-i18n="quietLink">Back to the top</a>
+        </div>
+        <p class="ref-text nedaa-prose"><span data-i18n="proseBefore">A link inside a sentence is underlined, like</span> <a href="#components" data-i18n="proseLink">the privacy policy</a><span data-i18n="proseAfter">.</span></p>
+
+        <h3 class="ref-subheading" data-i18n="inputs">Input</h3>
+        <label class="nedaa-field">
+          <span class="nedaa-field__label" data-i18n="cityLabel">City</span>
+          <input class="nedaa-input" type="text" autocomplete="address-level2" />
+        </label>
+
+        <h3 class="ref-subheading" data-i18n="header">Header</h3>
+        <p class="ref-text" data-i18n="headerText">The bar at the top of this page.</p>
+
+        <h3 class="ref-subheading" data-i18n="feature">Feature block</h3>
+      </section>
+
+      <section class="nedaa-feature ref-feature" aria-labelledby="feature-headline">
+        <div class="nedaa-feature__text">
+          <p class="nedaa-feature__label" data-i18n="featureLabel">Prayer times</p>
+          <h2 class="nedaa-feature__headline" id="feature-headline" data-i18n="featureHeadline">Prayer times wherever you are</h2>
+          <p class="nedaa-feature__explanation" data-i18n="featureExplanation">Nedaa works out the five prayers for your city and reminds you of each one the way you choose.</p>
+          <ul class="nedaa-feature__facts">
+            <li class="nedaa-feature__fact" data-i18n="fact1">23 calculation methods</li>
+            <li class="nedaa-feature__fact" data-i18n="fact2">An athan, a reminder before the prayer and an iqama reminder</li>
+            <li class="nedaa-feature__fact" data-i18n="fact3">Works offline once the times are synced</li>
+            <li class="nedaa-feature__fact" data-i18n="fact4">Free, with no ads and no account</li>
+          </ul>
+        </div>
+        <figure class="nedaa-feature__shot">
+          <img src="assets/screenshot-placeholder.svg" width="346" height="750" data-i18n-alt="shotAlt" alt="Placeholder for a screenshot of the prayer times screen" />
+        </figure>
+      </section>
+    </main>
+  </body>
+</html>

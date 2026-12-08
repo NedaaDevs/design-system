@@ -1,0 +1,4 @@
+dist/
+reference/fonts/
+.claude/
+.DS_Store

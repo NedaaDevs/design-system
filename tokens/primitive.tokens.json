@@ -1,0 +1,1178 @@
+{
+  "color": {
+    "light": {
+      "bg": {
+        "value": "#D8EBF6",
+        "oklch": "oklch(93% 0.025 230)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.bg"
+      },
+      "surface": {
+        "value": "#E7F9FFE6",
+        "oklch": "oklch(97% 0.02 222 / .9)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.surface"
+      },
+      "surface2": {
+        "value": "#D9F4FF99",
+        "oklch": "oklch(95% 0.032 225 / .6)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.surface2"
+      },
+      "surface2-soft": {
+        "value": "#D9F4FF99",
+        "oklch": "oklch(95% 0.032 225 / .6)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.surface2Soft. A row or field lifted inside a sheet; the same value as `surface2`."
+      },
+      "panel": {
+        "value": "#D9F4FF6B",
+        "oklch": "oklch(95% 0.032 225 / .42)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.panel. `surface2` thinned for a panel nested inside a sheet."
+      },
+      "raised": {
+        "value": "#E7F9FF",
+        "oklch": "oklch(97% 0.02 222)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.raised. A sheet or bar over any sky; opaque, so nothing shows through."
+      },
+      "shadow": {
+        "value": "#0717273D",
+        "oklch": "oklch(20% 0.04 250 / .24)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.shadow"
+      },
+      "fg": {
+        "value": "#081D36",
+        "oklch": "oklch(23% 0.055 254)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.fg"
+      },
+      "muted": {
+        "value": "#3B596E",
+        "oklch": "oklch(45% 0.05 240)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.muted"
+      },
+      "muted-sky": {
+        "value": "oklch(32% 0.05 240)",
+        "oklch": "oklch(32% 0.05 240)",
+        "description": "Muted text set on the day sky. Darker than the app's oklch(35% 0.05 240) so it passes 4.5:1 on every day sky. Departs from origin/v3; see docs/differences-from-app.md."
+      },
+      "hairline": {
+        "value": "#081D3614",
+        "oklch": "oklch(23% 0.055 254 / .08)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.hairline. Row separators and inset rings; resting surfaces draw this, not `border`."
+      },
+      "surface-glass": {
+        "value": "#E7F9FFA8",
+        "oklch": "oklch(97% 0.02 222 / .66)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.surfaceGlass. A resting card or list group."
+      },
+      "surface-float": {
+        "value": "#E7F9FFD6",
+        "oklch": "oklch(97% 0.02 222 / .84)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.surfaceFloat. Tab bar, toast, floating control and sheet header."
+      },
+      "highlight": {
+        "value": "#FFFFFF8C",
+        "oklch": "oklch(100% 0 0 / .55)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.highlight. The 1px inner top edge that catches light."
+      },
+      "accent-glow": {
+        "value": "#0053722E",
+        "oklch": "oklch(41.5% 0.09 232 / .18)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.accentGlow. Shadow colour of the next-prayer card and the primary button."
+      },
+      "border": {
+        "value": "#A1C4D5",
+        "oklch": "oklch(80% 0.045 230)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.border. Inputs, the compact segmented choice and focus rings."
+      },
+      "accent": {
+        "value": "#005372",
+        "oklch": "oklch(41.5% 0.09 232)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.accent"
+      },
+      "accent-soft": {
+        "value": "#D3EDF6",
+        "oklch": "oklch(93% 0.03 220)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.accentSoft"
+      },
+      "accent-edge": {
+        "value": "#00537285",
+        "oklch": "oklch(41.5% 0.09 232 / .52)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.accentEdge. Outline of a chosen pill: the accent at half strength."
+      },
+      "accent-line": {
+        "value": "#00537252",
+        "oklch": "oklch(41.5% 0.09 232 / .32)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.accentLine. A faint accent ring, e.g. round a hero icon."
+      },
+      "scrim": {
+        "value": "#0C17236B",
+        "oklch": "oklch(20% 0.03 254 / .42)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.scrim. The app dimmed behind a sheet: a navy on the ink's hue."
+      },
+      "success": {
+        "value": "#196C40",
+        "oklch": "oklch(47% 0.105 155)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.success"
+      },
+      "warn": {
+        "value": "#9F6B1E",
+        "oklch": "oklch(57% 0.11 72)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.warn"
+      },
+      "danger": {
+        "value": "#A13834",
+        "oklch": "oklch(49% 0.14 26)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.danger"
+      },
+      "bar": {
+        "value": "#E7F9FFD6",
+        "oklch": "oklch(97% 0.02 222 / .84)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.bar"
+      },
+      "track": {
+        "value": "#081D362E",
+        "oklch": "oklch(23% 0.055 254 / .18)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.track. Switch track while off, sheet handle, switch thumb: tints of the ink."
+      },
+      "handle": {
+        "value": "#081D3647",
+        "oklch": "oklch(23% 0.055 254 / .28)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.handle"
+      },
+      "thumb": {
+        "value": "#FCFCFC",
+        "oklch": "oklch(99% 0 0)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.thumb"
+      },
+      "pressed": {
+        "value": "#081D3612",
+        "oklch": "oklch(23% 0.055 254 / .07)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.pressed. A pressed row's wash: a faint tint of the ink."
+      },
+      "tile": {
+        "value": "#C4E8F6",
+        "oklch": "oklch(91% 0.042 223)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.tile. The tinted square behind a row's accent glyph."
+      },
+      "accent-tint": {
+        "value": "#0053721F",
+        "oklch": "oklch(41.5% 0.09 232 / .12)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.accentTint. An accent pill's fill."
+      },
+      "quiet-tint": {
+        "value": "#081D3612",
+        "oklch": "oklch(23% 0.055 254 / .07)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.quietTint. A quiet pill's fill and the segmented choice's sunken track."
+      },
+      "warn-tint": {
+        "value": "#9F6B1E24",
+        "oklch": "oklch(57% 0.11 72 / .14)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.warnTint. A warn pill's or warn glyph tile's fill."
+      },
+      "success-tint": {
+        "value": "#05793724",
+        "oklch": "oklch(50.5% 0.137 150.1 / .14)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.successTint. A success glyph tile's fill: the theme's `$success`, thinned."
+      },
+      "danger-tint": {
+        "value": "#A138341F",
+        "oklch": "oklch(49% 0.14 26 / .12)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.dangerTint. A danger glyph tile's fill."
+      },
+      "danger-edge": {
+        "value": "#A1383480",
+        "oklch": "oklch(49% 0.14 26 / .5)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.dangerEdge. A danger note's outline: the danger colour at half strength."
+      },
+      "surface-quiet": {
+        "value": "#E7F9FF75",
+        "oklch": "oklch(97% 0.02 222 / .46)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.surfaceQuiet. A Today prayer card: the surface thinned below `surfaceGlass`."
+      },
+      "accent-ring": {
+        "value": "#00537259",
+        "oklch": "oklch(41.5% 0.09 232 / .35)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.accentRing. The 1pt ring inside the next prayer's card."
+      },
+      "accent-text": {
+        "value": "#00354B",
+        "oklch": "oklch(31% 0.09 232)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.accentText. The accent for words: deep enough for 14pt text on every light sky."
+      },
+      "trail": {
+        "value": "#FFFFFFCC",
+        "oklch": "oklch(100% 0 0 / .8)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.trail. The bowl's rim behind its body: the sun's white."
+      },
+      "field-border": {
+        "value": "oklch(62% 0.05 235)",
+        "oklch": "oklch(62% 0.05 235)",
+        "description": "An input's edge: the lightest step that passes 3:1 on the field on every sky. The app uses border (oklch(80% 0.045 230)). Departs from origin/v3; see docs/differences-from-app.md."
+      }
+    },
+    "dark": {
+      "bg": {
+        "value": "#000103",
+        "oklch": "oklch(7% 0.015 252)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.bg"
+      },
+      "surface": {
+        "value": "#071C3B",
+        "oklch": "oklch(23% 0.065 258)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.surface"
+      },
+      "surface2": {
+        "value": "#0D2346",
+        "oklch": "oklch(26% 0.072 260)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.surface2"
+      },
+      "surface2-soft": {
+        "value": "#0D234699",
+        "oklch": "oklch(26% 0.072 260 / .6)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.surface2Soft"
+      },
+      "panel": {
+        "value": "#0D23466B",
+        "oklch": "oklch(26% 0.072 260 / .42)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.panel"
+      },
+      "raised": {
+        "value": "#071C3B",
+        "oklch": "oklch(23% 0.065 258)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.raised"
+      },
+      "shadow": {
+        "value": "#00000280",
+        "oklch": "oklch(5% 0.03 260 / .5)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.shadow"
+      },
+      "fg": {
+        "value": "#DCEAF2",
+        "oklch": "oklch(93% 0.018 230)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.fg"
+      },
+      "muted": {
+        "value": "#93A7BA",
+        "oklch": "oklch(72% 0.035 245)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.muted"
+      },
+      "muted-sky": {
+        "value": "oklch(73% 0.035 245)",
+        "oklch": "oklch(73% 0.035 245)",
+        "description": "Muted text set on the night sky. Lighter than the app's oklch(72% 0.035 245) so it passes 4.5:1 on the quiet surface. Departs from origin/v3; see docs/differences-from-app.md."
+      },
+      "hairline": {
+        "value": "#DCEAF21A",
+        "oklch": "oklch(93% 0.018 230 / .10)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.hairline"
+      },
+      "surface-glass": {
+        "value": "#0D23469E",
+        "oklch": "oklch(26% 0.072 260 / .62)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.surfaceGlass"
+      },
+      "surface-float": {
+        "value": "#071C3BD6",
+        "oklch": "oklch(23% 0.065 258 / .84)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.surfaceFloat"
+      },
+      "highlight": {
+        "value": "#FFFFFF14",
+        "oklch": "oklch(100% 0 0 / .08)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.highlight"
+      },
+      "accent-glow": {
+        "value": "#DBBB5629",
+        "oklch": "oklch(80% 0.125 92 / .16)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentGlow"
+      },
+      "border": {
+        "value": "#2D415D",
+        "oklch": "oklch(37% 0.055 257)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.border"
+      },
+      "accent": {
+        "value": "#DBBB56",
+        "oklch": "oklch(80% 0.125 92)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accent"
+      },
+      "accent-soft": {
+        "value": "#423310",
+        "oklch": "oklch(33% 0.055 85)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentSoft"
+      },
+      "accent-edge": {
+        "value": "#DBBB5685",
+        "oklch": "oklch(80% 0.125 92 / .52)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentEdge"
+      },
+      "accent-line": {
+        "value": "#DBBB5652",
+        "oklch": "oklch(80% 0.125 92 / .32)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentLine"
+      },
+      "scrim": {
+        "value": "#0618216B",
+        "oklch": "oklch(20% 0.03 230 / .42)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.scrim"
+      },
+      "success": {
+        "value": "#4ABBA1",
+        "oklch": "oklch(72% 0.11 175)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.success"
+      },
+      "warn": {
+        "value": "#D9AC5E",
+        "oklch": "oklch(77% 0.11 80)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.warn"
+      },
+      "danger": {
+        "value": "#ED8C80",
+        "oklch": "oklch(74% 0.12 28)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.danger"
+      },
+      "bar": {
+        "value": "#071C3BD6",
+        "oklch": "oklch(23% 0.065 258 / .84)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.bar"
+      },
+      "track": {
+        "value": "#DCEAF22E",
+        "oklch": "oklch(93% 0.018 230 / .18)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.track"
+      },
+      "handle": {
+        "value": "#DCEAF247",
+        "oklch": "oklch(93% 0.018 230 / .28)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.handle"
+      },
+      "thumb": {
+        "value": "#FCFCFC",
+        "oklch": "oklch(99% 0 0)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.thumb"
+      },
+      "pressed": {
+        "value": "#DCEAF214",
+        "oklch": "oklch(93% 0.018 230 / .08)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.pressed"
+      },
+      "tile": {
+        "value": "#223653",
+        "oklch": "oklch(33% 0.058 258)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.tile"
+      },
+      "accent-tint": {
+        "value": "#DBBB561F",
+        "oklch": "oklch(80% 0.125 92 / .12)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentTint"
+      },
+      "quiet-tint": {
+        "value": "#DCEAF212",
+        "oklch": "oklch(93% 0.018 230 / .07)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.quietTint"
+      },
+      "warn-tint": {
+        "value": "#D9AC5E24",
+        "oklch": "oklch(77% 0.11 80 / .14)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.warnTint"
+      },
+      "success-tint": {
+        "value": "#86EFAC24",
+        "oklch": "oklch(87% 0.136 154.5 / .14)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.successTint"
+      },
+      "danger-tint": {
+        "value": "#ED8C801F",
+        "oklch": "oklch(74% 0.12 28 / .12)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.dangerTint"
+      },
+      "danger-edge": {
+        "value": "#ED8C8080",
+        "oklch": "oklch(74% 0.12 28 / .5)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.dangerEdge"
+      },
+      "surface-quiet": {
+        "value": "#FFFFFF0F",
+        "oklch": "oklch(100% 0 0 / .06)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.surfaceQuiet"
+      },
+      "accent-ring": {
+        "value": "#DBBB5659",
+        "oklch": "oklch(80% 0.125 92 / .35)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentRing"
+      },
+      "accent-text": {
+        "value": "#DBBB56",
+        "oklch": "oklch(80% 0.125 92)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentText. The accent for words; the gold already reads on the night sky."
+      },
+      "trail": {
+        "value": "#DEE7F299",
+        "oklch": "oklch(92.5% 0.018 250 / .6)",
+        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.trail. The bowl's rim behind its body: the moon's halo."
+      },
+      "field-border": {
+        "value": "oklch(52% 0.05 250)",
+        "oklch": "oklch(52% 0.05 250)",
+        "description": "An input's edge: the lightest step that passes 3:1 on the field on every sky. The app uses border (oklch(37% 0.055 257)). Departs from origin/v3; see docs/differences-from-app.md."
+      }
+    },
+    "sky": {
+      "day": {
+        "base": {
+          "0": {
+            "value": "oklch(74% 0.115 250)",
+            "oklch": "oklch(74% 0.115 250)",
+            "description": "The day sky's top stop, lighter than the app's oklch(72% 0.12 250) so accent and muted text pass at the top. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "42": {
+            "value": "#6BB3F1",
+            "oklch": "oklch(74.5% 0.115 246)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.base, stop at 0.42"
+          },
+          "74": {
+            "value": "#74BFF2",
+            "oklch": "oklch(77.5% 0.105 240)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.base, stop at 0.74"
+          },
+          "100": {
+            "value": "#7AC8F5",
+            "oklch": "oklch(80% 0.1 235)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.base, stop at 1"
+          }
+        },
+        "glow": {
+          "0": {
+            "value": "#FFF8D67A",
+            "oklch": "oklch(97.5% 0.075 97 / .48)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.glow, stop at 0"
+          },
+          "44": {
+            "value": "#FFF3D233",
+            "oklch": "oklch(96.5% 0.045 90 / .2)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.glow, stop at 0.44"
+          },
+          "70": {
+            "value": "#FEF3D600",
+            "oklch": "oklch(96.5% 0.04 90 / 0)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.glow, stop at 0.7"
+          }
+        },
+        "horizon": {
+          "0": {
+            "value": "#C0F3F36B",
+            "oklch": "oklch(93% 0.052 196 / .42)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.horizon, stop at 0"
+          },
+          "58": {
+            "value": "#CAF1F200",
+            "oklch": "oklch(93% 0.04 200 / 0)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.horizon, stop at 0.58"
+          }
+        },
+        "edge-wash": {
+          "0": {
+            "value": "#8378A624",
+            "oklch": "oklch(60% 0.07 295 / .14)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.edgeWash, stop at 0"
+          },
+          "12": {
+            "value": "#BDA3C91F",
+            "oklch": "oklch(75% 0.06 315 / .12)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.edgeWash, stop at 0.12"
+          },
+          "34": {
+            "value": "#FCFCFC00",
+            "oklch": "oklch(99% 0 0 / 0)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.edgeWash, stop at 0.34"
+          },
+          "64": {
+            "value": "#FCFCFC00",
+            "oklch": "oklch(99% 0 0 / 0)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.edgeWash, stop at 0.64"
+          },
+          "80": {
+            "value": "#D28DA724",
+            "oklch": "oklch(72% 0.09 355 / .14)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.edgeWash, stop at 0.8"
+          },
+          "96": {
+            "value": "#424A7329",
+            "oklch": "oklch(42% 0.07 275 / .16)",
+            "description": "origin/v3:src/constants/Sky.ts LIGHT_SKY.edgeWash, stop at 0.96"
+          }
+        }
+      },
+      "night": {
+        "moon": {
+          "value": "#0831718C",
+          "oklch": "oklch(33% 0.12 260 / .55)",
+          "description": "origin/v3:src/constants/Sky.ts DARK_SKY.moon.color. A soft-edged disc where the day sky has its sun."
+        },
+        "moon-halo": {
+          "value": "#1F244D3D",
+          "oklch": "oklch(28% 0.075 275 / .24)",
+          "description": "origin/v3:src/constants/Sky.ts DARK_SKY.moonHalo.color. A wider, fainter disc offset from the moon."
+        },
+        "dawn": {
+          "value": "mix-oklab({color.dark.surface}, {color.phase.dawn.tint}, 14%)",
+          "description": "The night Dawn tint: the dawn tint mixed into the night surface in OKLab. Departs from origin/v3; see docs/differences-from-app.md."
+        },
+        "asr-glow": {
+          "0": {
+            "value": "oklch(78% 0.11 85 / .14)",
+            "oklch": "oklch(78% 0.11 85 / .14)",
+            "description": "The night Asr gold light, stop at 0. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "70": {
+            "value": "oklch(78% 0.11 85 / 0)",
+            "oklch": "oklch(78% 0.11 85 / 0)",
+            "description": "The night Asr gold light, clear at 0.7."
+          }
+        }
+      },
+      "dawn": {
+        "base": {
+          "0": {
+            "value": "oklch(79% 0.075 255)",
+            "oklch": "oklch(79% 0.075 255)",
+            "description": "Dawn's opaque base: cool and pale, first warmth low down, stop at 0. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "42": {
+            "value": "oklch(83% 0.06 270)",
+            "oklch": "oklch(83% 0.06 270)",
+            "description": "Dawn's opaque base: cool and pale, first warmth low down, stop at 0.42. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "74": {
+            "value": "oklch(87% 0.05 320)",
+            "oklch": "oklch(87% 0.05 320)",
+            "description": "Dawn's opaque base: cool and pale, first warmth low down, stop at 0.74. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "100": {
+            "value": "oklch(90% 0.055 50)",
+            "oklch": "oklch(90% 0.055 50)",
+            "description": "Dawn's opaque base: cool and pale, first warmth low down, stop at 1. Departs from origin/v3; see docs/differences-from-app.md."
+          }
+        }
+      },
+      "asr": {
+        "base": {
+          "0": {
+            "value": "oklch(73.5% 0.105 248)",
+            "oklch": "oklch(73.5% 0.105 248)",
+            "description": "Asr's opaque base: a blue a little softer than plain, stop at 0. Tuned lighter for contrast. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "42": {
+            "value": "oklch(76% 0.095 244)",
+            "oklch": "oklch(76% 0.095 244)",
+            "description": "Asr's opaque base: a blue a little softer than plain, stop at 0.42. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "74": {
+            "value": "oklch(80% 0.08 235)",
+            "oklch": "oklch(80% 0.08 235)",
+            "description": "Asr's opaque base: a blue a little softer than plain, stop at 0.74. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "100": {
+            "value": "oklch(84% 0.065 220)",
+            "oklch": "oklch(84% 0.065 220)",
+            "description": "Asr's opaque base: a blue a little softer than plain, stop at 1. Departs from origin/v3; see docs/differences-from-app.md."
+          }
+        },
+        "glow": {
+          "0": {
+            "value": "oklch(90% 0.11 85 / .6)",
+            "oklch": "oklch(90% 0.11 85 / .6)",
+            "description": "Asr's gold light, stop at 0. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "44": {
+            "value": "oklch(90% 0.08 85 / .22)",
+            "oklch": "oklch(90% 0.08 85 / .22)",
+            "description": "Asr's gold light, stop at 0.44. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "70": {
+            "value": "oklch(90% 0.08 85 / 0)",
+            "oklch": "oklch(90% 0.08 85 / 0)",
+            "description": "Asr's gold light, stop at 0.7. Departs from origin/v3; see docs/differences-from-app.md."
+          }
+        }
+      },
+      "maghrib": {
+        "base": {
+          "0": {
+            "value": "oklch(74% 0.1 265)",
+            "oklch": "oklch(74% 0.1 265)",
+            "description": "Maghrib's opaque base: violet to rose to peach, stop at 0. Tuned lighter for contrast. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "42": {
+            "value": "oklch(74.5% 0.095 300)",
+            "oklch": "oklch(74.5% 0.095 300)",
+            "description": "Maghrib's opaque base: violet to rose to peach, stop at 0.42. Tuned lighter for contrast. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "74": {
+            "value": "oklch(80% 0.09 345)",
+            "oklch": "oklch(80% 0.09 345)",
+            "description": "Maghrib's opaque base: violet to rose to peach, stop at 0.74. Departs from origin/v3; see docs/differences-from-app.md."
+          },
+          "100": {
+            "value": "oklch(87% 0.085 55)",
+            "oklch": "oklch(87% 0.085 55)",
+            "description": "Maghrib's opaque base: violet to rose to peach, stop at 1. Departs from origin/v3; see docs/differences-from-app.md."
+          }
+        }
+      }
+    },
+    "phase": {
+      "maghrib": {
+        "night": {
+          "to": {
+            "value": "#262A52",
+            "description": "origin/v3:src/constants/Palette.ts PHASE_GRADIENTS.maghrib.dark.to. Hex only in the source."
+          }
+        }
+      },
+      "dawn": {
+        "tint": {
+          "value": "#BFAFCF",
+          "description": "origin/v3:src/constants/Palette.ts PHASE_GRADIENTS.dawn.light.tint. Hex only in the source."
+        }
+      }
+    },
+    "skyline": {
+      "day": {
+        "value": "#003D4540",
+        "oklch": "oklch(33% 0.08 209 / .25)",
+        "description": "origin/v3:src/constants/Palette.ts LIGHT_SKYLINE. The skyline at the foot of a cool place hero."
+      },
+      "night": {
+        "value": "#00020B8C",
+        "oklch": "oklch(9% 0.035 257 / .55)",
+        "description": "origin/v3:src/constants/Palette.ts DARK_SKYLINE. The skyline at the foot of every night place hero."
+      }
+    }
+  },
+  "size": {
+    "0": {
+      "value": "0px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"0\"]"
+    },
+    "1": {
+      "value": "4px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"1\"]"
+    },
+    "2": {
+      "value": "8px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"2\"]"
+    },
+    "3": {
+      "value": "12px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"3\"]"
+    },
+    "4": {
+      "value": "16px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"4\"]"
+    },
+    "5": {
+      "value": "20px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"5\"]"
+    },
+    "6": {
+      "value": "24px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"6\"]"
+    },
+    "7": {
+      "value": "28px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"7\"]"
+    },
+    "8": {
+      "value": "32px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"8\"]"
+    },
+    "9": {
+      "value": "36px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"9\"]"
+    },
+    "10": {
+      "value": "40px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"10\"]"
+    },
+    "11": {
+      "value": "44px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"11\"]"
+    },
+    "12": {
+      "value": "48px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"12\"]"
+    },
+    "14": {
+      "value": "56px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"14\"]"
+    },
+    "16": {
+      "value": "64px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"16\"]"
+    },
+    "20": {
+      "value": "80px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"20\"]"
+    },
+    "24": {
+      "value": "96px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"24\"]"
+    },
+    "0-5": {
+      "value": "2px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"0.5\"]"
+    },
+    "1-5": {
+      "value": "6px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"1.5\"]"
+    },
+    "2-5": {
+      "value": "10px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"2.5\"]"
+    },
+    "3-5": {
+      "value": "14px",
+      "description": "origin/v3: the app's theme config, tokens.size[\"3.5\"]"
+    },
+    "target": {
+      "value": "44px",
+      "description": "origin/v3: the app's theme config, tokens.size.target. The touch floor"
+    },
+    "target-tab": {
+      "value": "56px",
+      "description": "origin/v3: the app's theme config, tokens.size.targetTab. The tab bar's touch height"
+    },
+    "button-default": {
+      "value": "50px",
+      "description": "origin/v3:src/components/ui/button/index.tsx DEFAULT_HEIGHT. No size step is 50; the default button stands this high"
+    }
+  },
+  "space": {
+    "0": {
+      "value": "0px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"0\"]"
+    },
+    "1": {
+      "value": "4px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"1\"]"
+    },
+    "2": {
+      "value": "8px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"2\"]"
+    },
+    "3": {
+      "value": "12px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"3\"]"
+    },
+    "4": {
+      "value": "16px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"4\"]"
+    },
+    "5": {
+      "value": "20px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"5\"]"
+    },
+    "6": {
+      "value": "24px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"6\"]"
+    },
+    "7": {
+      "value": "28px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"7\"]"
+    },
+    "8": {
+      "value": "32px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"8\"]"
+    },
+    "9": {
+      "value": "36px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"9\"]"
+    },
+    "10": {
+      "value": "40px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"10\"]"
+    },
+    "11": {
+      "value": "44px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"11\"]"
+    },
+    "12": {
+      "value": "48px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"12\"]"
+    },
+    "14": {
+      "value": "56px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"14\"]"
+    },
+    "16": {
+      "value": "64px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"16\"]"
+    },
+    "20": {
+      "value": "80px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"20\"]"
+    },
+    "0-5": {
+      "value": "2px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"0.5\"]"
+    },
+    "1-5": {
+      "value": "6px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"1.5\"]"
+    },
+    "2-5": {
+      "value": "10px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"2.5\"]"
+    },
+    "3-5": {
+      "value": "14px",
+      "description": "origin/v3: the app's theme config, tokens.space[\"3.5\"]"
+    },
+    "hero-gap": {
+      "value": "22px",
+      "description": "origin/v3: the app's theme config, tokens.space.heroGap. The one named gap with no numeric step"
+    }
+  },
+  "radius": {
+    "8": {
+      "value": "8px",
+      "description": "origin/v3: the app's theme config, tokens.radius.chip"
+    },
+    "12": {
+      "value": "12px",
+      "description": "origin/v3: the app's theme config, tokens.radius.control"
+    },
+    "16": {
+      "value": "16px",
+      "description": "origin/v3: the app's theme config, tokens.radius.card"
+    },
+    "18": {
+      "value": "18px",
+      "description": "origin/v3: the app's theme config, tokens.radius.sheet"
+    },
+    "24": {
+      "value": "24px",
+      "description": "origin/v3: the app's theme config, tokens.radius.hero"
+    },
+    "999": {
+      "value": "999px",
+      "description": "origin/v3: the app's theme config, tokens.radius.pill"
+    }
+  },
+  "font": {
+    "size": {
+      "1": {
+        "value": "10px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"1\"]. arabicFont.size holds the same value"
+      },
+      "2": {
+        "value": "12px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"2\"]. arabicFont.size holds the same value"
+      },
+      "3": {
+        "value": "14px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"3\"]. arabicFont.size holds the same value"
+      },
+      "4": {
+        "value": "16px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"4\"]. arabicFont.size holds the same value"
+      },
+      "5": {
+        "value": "18px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"5\"]. arabicFont.size holds the same value"
+      },
+      "6": {
+        "value": "20px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"6\"]. arabicFont.size holds the same value"
+      },
+      "7": {
+        "value": "24px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"7\"]. arabicFont.size holds the same value"
+      },
+      "8": {
+        "value": "30px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"8\"]. arabicFont.size holds the same value"
+      },
+      "9": {
+        "value": "36px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"9\"]. arabicFont.size holds the same value"
+      },
+      "10": {
+        "value": "48px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"10\"]. arabicFont.size holds the same value"
+      },
+      "2-75": {
+        "value": "13px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"2.75\"]. arabicFont.size holds the same value"
+      },
+      "3-75": {
+        "value": "15px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"3.75\"]. arabicFont.size holds the same value"
+      },
+      "6-5": {
+        "value": "22px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"6.5\"]. arabicFont.size holds the same value"
+      },
+      "7-5": {
+        "value": "26px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"7.5\"]. arabicFont.size holds the same value"
+      },
+      "8-5": {
+        "value": "32px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"8.5\"]. arabicFont.size holds the same value"
+      },
+      "10-5": {
+        "value": "40px",
+        "description": "origin/v3: the app's theme config, latinFont.size[\"10.5\"]. arabicFont.size holds the same value"
+      },
+      "page-title": {
+        "value": "56px",
+        "description": "A full-screen section's title on a wide page. The app sets no size above 40px. The website's own; the app has nothing like it. Awaiting the owner's approval."
+      },
+      "page-display": {
+        "value": "96px",
+        "description": "The first screen's headline on a wide page. The app sets no size above 40px. The website's own; the app has nothing like it. Awaiting the owner's approval."
+      }
+    },
+    "line-height": {
+      "1": {
+        "value": "14px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"1\"]. arabicFont.lineHeight holds the same value"
+      },
+      "2": {
+        "value": "16px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"2\"]. arabicFont.lineHeight holds the same value"
+      },
+      "3": {
+        "value": "20px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"3\"]. arabicFont.lineHeight holds the same value"
+      },
+      "4": {
+        "value": "24px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"4\"]. arabicFont.lineHeight holds the same value"
+      },
+      "5": {
+        "value": "28px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"5\"]. arabicFont.lineHeight holds the same value"
+      },
+      "6": {
+        "value": "28px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"6\"]. arabicFont.lineHeight holds the same value"
+      },
+      "7": {
+        "value": "32px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"7\"]. arabicFont.lineHeight holds the same value"
+      },
+      "8": {
+        "value": "36px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"8\"]. arabicFont.lineHeight holds the same value"
+      },
+      "9": {
+        "value": "40px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"9\"]. arabicFont.lineHeight holds the same value"
+      },
+      "10": {
+        "value": "48px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"10\"]. arabicFont.lineHeight holds the same value"
+      },
+      "2-75": {
+        "value": "20px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"2.75\"]. arabicFont.lineHeight holds the same value"
+      },
+      "3-75": {
+        "value": "21px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"3.75\"]. arabicFont.lineHeight holds the same value"
+      },
+      "6-5": {
+        "value": "30px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"6.5\"]. arabicFont.lineHeight holds the same value"
+      },
+      "7-5": {
+        "value": "34px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"7.5\"]. arabicFont.lineHeight holds the same value"
+      },
+      "8-5": {
+        "value": "40px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"8.5\"]. arabicFont.lineHeight holds the same value"
+      },
+      "10-5": {
+        "value": "52px",
+        "description": "origin/v3: the app's theme config, latinFont.lineHeight[\"10.5\"]. arabicFont.lineHeight holds the same value"
+      }
+    },
+    "weight": {
+      "regular": {
+        "value": 400,
+        "description": "origin/v3: the app's theme config, latinFont.weight[1]"
+      },
+      "medium": {
+        "value": 500,
+        "description": "origin/v3: the app's theme config, latinFont.weight[2]"
+      },
+      "semibold": {
+        "value": 600,
+        "description": "origin/v3: the app's theme config, latinFont.weight[3]"
+      },
+      "bold": {
+        "value": 700,
+        "description": "origin/v3: the app's theme config, latinFont.weight[4]"
+      }
+    },
+    "letter-spacing": {
+      "none": {
+        "value": "0",
+        "description": "origin/v3: the app's theme config, latinFont.letterSpacing. Every step is 0 in both scripts"
+      }
+    }
+  },
+  "text-scale": {
+    "default": {
+      "value": 1,
+      "description": "origin/v3:src/constants/TextSize.ts TEXT_SIZE_MULTIPLIERS.DEFAULT"
+    },
+    "large": {
+      "value": 1.15,
+      "description": "origin/v3:src/constants/TextSize.ts TEXT_SIZE_MULTIPLIERS.LARGE"
+    },
+    "xlarge": {
+      "value": 1.3,
+      "description": "origin/v3:src/constants/TextSize.ts TEXT_SIZE_MULTIPLIERS.XLARGE"
+    },
+    "max": {
+      "value": 1.5,
+      "description": "origin/v3:src/constants/TextSize.ts TEXT_SIZE_MULTIPLIERS.MAX"
+    }
+  },
+  "duration": {
+    "press": {
+      "value": "80ms",
+      "description": "origin/v3:src/constants/Motion.ts DURATION_MS.PRESS. A finger landing on a row or card"
+    },
+    "hero-fade": {
+      "value": "120ms",
+      "description": "origin/v3:src/constants/Motion.ts SHEET_MOTION.HERO_FADE_MS"
+    },
+    "quick": {
+      "value": "160ms",
+      "description": "origin/v3:src/constants/Motion.ts DURATION_MS.QUICK"
+    },
+    "reduced-fade": {
+      "value": "200ms",
+      "description": "origin/v3:src/constants/Motion.ts SHEET_MOTION.REDUCED_FADE_MS. A fade in place when motion is reduced"
+    },
+    "settle": {
+      "value": "220ms",
+      "description": "origin/v3:src/constants/Motion.ts DURATION_MS.SETTLE"
+    },
+    "gentle": {
+      "value": "280ms",
+      "description": "origin/v3:src/constants/Motion.ts DURATION_MS.GENTLE"
+    },
+    "dissolve": {
+      "value": "350ms",
+      "description": "origin/v3:src/constants/Motion.ts DURATION_MS.DISSOLVE. A theme change"
+    },
+    "sky": {
+      "value": "720ms",
+      "description": "origin/v3:src/constants/Motion.ts DURATION_MS.SKY"
+    }
+  },
+  "easing": {
+    "sheet": {
+      "value": "cubic-bezier(0.32, 0.72, 0, 1)",
+      "description": "origin/v3:src/constants/Motion.ts SHEET_CURVE. Quick start, long settle"
+    },
+    "in-out": {
+      "value": "cubic-bezier(0.42, 0, 0.58, 1)",
+      "description": "origin/v3:src/constants/Motion.ts EASE_IN_OUT_CURVE. Slow at both ends"
+    }
+  },
+  "opacity": {
+    "pressed": {
+      "value": 0.8,
+      "description": "origin/v3:src/components/ui/button/index.tsx pressStyle.opacity"
+    },
+    "disabled": {
+      "value": 0.4,
+      "description": "origin/v3:src/components/ui/button/intents.ts DISABLED_OPACITY"
+    },
+    "body-behind-text": {
+      "value": 0.4,
+      "description": "origin/v3:src/constants/Sky.ts BODY_BEHIND_TEXT.opacity. A sun or moon behind text fades to this"
+    }
+  },
+  "blur": {
+    "float": {
+      "value": "28px",
+      "description": "origin/v3:src/constants/Blur.ts BLUR.FLOAT. Tab bar, toast, floating control"
+    },
+    "sheet": {
+      "value": "40px",
+      "description": "origin/v3:src/constants/Blur.ts BLUR.SHEET. The header of a sheet"
+    }
+  },
+  "shadow": {
+    "light": {
+      "e1": {
+        "value": "0 1px 2px rgba(7, 23, 39, 0.06), 0 6px 16px rgba(7, 23, 39, 0.06)",
+        "description": "origin/v3:src/constants/Elevation.ts. ELEVATION e1, light; the hue is the palette's shadow colour without its alpha"
+      },
+      "e2": {
+        "value": "0 2px 4px rgba(7, 23, 39, 0.08), 0 12px 32px rgba(7, 23, 39, 0.12)",
+        "description": "origin/v3:src/constants/Elevation.ts. ELEVATION e2, light; the hue is the palette's shadow colour without its alpha"
+      },
+      "e3": {
+        "value": "0 -8px 24px rgba(7, 23, 39, 0.1), 0 -24px 64px rgba(7, 23, 39, 0.18)",
+        "description": "origin/v3:src/constants/Elevation.ts. ELEVATION e3, light; the hue is the palette's shadow colour without its alpha"
+      },
+      "contact": {
+        "value": "0 2px 4px rgba(7, 23, 39, 0.08)",
+        "description": "origin/v3:src/constants/Elevation.ts. ELEVATION CONTACT_SHADOW, light; the hue is the palette's shadow colour without its alpha"
+      }
+    },
+    "dark": {
+      "e1": {
+        "value": "0 1px 2px rgba(0, 0, 2, 0.3), 0 6px 16px rgba(0, 0, 2, 0.28)",
+        "description": "origin/v3:src/constants/Elevation.ts. ELEVATION e1, dark; the hue is the palette's shadow colour without its alpha"
+      },
+      "e2": {
+        "value": "0 2px 4px rgba(0, 0, 2, 0.35), 0 12px 32px rgba(0, 0, 2, 0.45)",
+        "description": "origin/v3:src/constants/Elevation.ts. ELEVATION e2, dark; the hue is the palette's shadow colour without its alpha"
+      },
+      "e3": {
+        "value": "0 -8px 24px rgba(0, 0, 2, 0.35), 0 -24px 64px rgba(0, 0, 2, 0.55)",
+        "description": "origin/v3:src/constants/Elevation.ts. ELEVATION e3, dark; the hue is the palette's shadow colour without its alpha"
+      },
+      "contact": {
+        "value": "0 2px 4px rgba(0, 0, 2, 0.35)",
+        "description": "origin/v3:src/constants/Elevation.ts. ELEVATION CONTACT_SHADOW, dark; the hue is the palette's shadow colour without its alpha"
+      }
+    }
+  },
+  "width": {
+    "column": {
+      "value": "600px",
+      "description": "origin/v3:src/constants/ExpandedWidth.ts EXPANDED_WIDTH.COLUMN. A screen's content column on an expanded window"
+    },
+    "dialog": {
+      "value": "540px",
+      "description": "origin/v3:src/constants/ExpandedWidth.ts EXPANDED_WIDTH.DIALOG"
+    },
+    "tab-bar": {
+      "value": "420px",
+      "description": "origin/v3:src/constants/ExpandedWidth.ts EXPANDED_WIDTH.TAB_BAR"
+    },
+    "page": {
+      "value": "1080px",
+      "description": "A text column and a phone screenshot side by side. The website's own; the app has nothing like it. Awaiting the owner's approval."
+    },
+    "shot-framed": {
+      "value": "360px",
+      "description": "The widest a phone screenshot runs when it carries its own device frame. The website's own; the app has nothing like it. Awaiting the owner's approval."
+    }
+  },
+  "breakpoint": {
+    "expanded": {
+      "value": "560px",
+      "description": "origin/v3:src/hooks/useDeviceClass.ts EXPANDED_MIN_DP. Read from the shorter edge of the window"
+    }
+  }
+}

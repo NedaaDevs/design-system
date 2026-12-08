@@ -1,0 +1,494 @@
+{
+  "theme": {
+    "name": "dark",
+    "brightness": "dark",
+    "description": "Night: NEDAA_DARK from origin/v3:src/constants/Palette.ts mapped to roles, with the changes listed in docs/differences-from-app.md."
+  },
+  "semantic": {
+    "color": {
+      "ground": {
+        "value": "{color.dark.bg}"
+      },
+      "ink": {
+        "value": "{color.dark.fg}"
+      },
+      "ink-muted": {
+        "value": "{color.dark.muted}"
+      },
+      "ink-muted-on-sky": {
+        "value": "{color.dark.muted-sky}"
+      },
+      "ink-on-accent": {
+        "value": "{color.dark.bg}",
+        "description": "The sky colour, as the app's primary button inks its label."
+      },
+      "accent": {
+        "value": "{color.dark.accent}"
+      },
+      "accent-text": {
+        "value": "{color.dark.accent-text}"
+      },
+      "accent-soft": {
+        "value": "{color.dark.accent-soft}"
+      },
+      "accent-tint": {
+        "value": "{color.dark.accent-tint}"
+      },
+      "accent-edge": {
+        "value": "{color.dark.accent-edge}"
+      },
+      "accent-line": {
+        "value": "{color.dark.accent-line}"
+      },
+      "accent-ring": {
+        "value": "{color.dark.accent-ring}"
+      },
+      "accent-glow": {
+        "value": "{color.dark.accent-glow}"
+      },
+      "surface": {
+        "value": "{color.dark.surface-glass}"
+      },
+      "surface-quiet": {
+        "value": "{color.dark.surface-quiet}"
+      },
+      "surface-float": {
+        "value": "{color.dark.surface-float}"
+      },
+      "surface-raised": {
+        "value": "{color.dark.raised}"
+      },
+      "surface-field": {
+        "value": "{color.dark.surface}"
+      },
+      "surface-lifted": {
+        "value": "{color.dark.surface2}"
+      },
+      "surface-lifted-soft": {
+        "value": "{color.dark.surface2-soft}"
+      },
+      "panel": {
+        "value": "{color.dark.panel}"
+      },
+      "bar": {
+        "value": "{color.dark.bar}"
+      },
+      "highlight": {
+        "value": "{color.dark.highlight}"
+      },
+      "hairline": {
+        "value": "{color.dark.hairline}"
+      },
+      "border": {
+        "value": "{color.dark.border}"
+      },
+      "focus": {
+        "value": "{color.dark.accent-text}",
+        "description": "The app's palette names border for focus rings; border measures under 3:1 on the sky, so the web's focus ring takes accent-text. Awaits the owner's approval."
+      },
+      "pressed": {
+        "value": "{color.dark.pressed}"
+      },
+      "quiet-tint": {
+        "value": "{color.dark.quiet-tint}"
+      },
+      "tile": {
+        "value": "{color.dark.tile}"
+      },
+      "track": {
+        "value": "{color.dark.track}"
+      },
+      "handle": {
+        "value": "{color.dark.handle}"
+      },
+      "thumb": {
+        "value": "{color.dark.thumb}"
+      },
+      "trail": {
+        "value": "{color.dark.trail}"
+      },
+      "scrim": {
+        "value": "{color.dark.scrim}"
+      },
+      "shadow": {
+        "value": "{color.dark.shadow}"
+      },
+      "success": {
+        "value": "{color.dark.success}"
+      },
+      "success-tint": {
+        "value": "{color.dark.success-tint}"
+      },
+      "warn": {
+        "value": "{color.dark.warn}"
+      },
+      "warn-tint": {
+        "value": "{color.dark.warn-tint}"
+      },
+      "danger": {
+        "value": "{color.dark.danger}"
+      },
+      "danger-tint": {
+        "value": "{color.dark.danger-tint}"
+      },
+      "danger-edge": {
+        "value": "{color.dark.danger-edge}"
+      },
+      "skyline": {
+        "value": "{color.skyline.night}",
+        "description": "Awaiting the owner's approval. Reuses the app's place-hero skyline value, origin/v3:src/constants/Palette.ts PLACE_HERO_PAINT."
+      },
+      "field-border": {
+        "value": "{color.dark.field-border}"
+      }
+    },
+    "sky": {
+      "plain": {
+        "value": {
+          "layers": [
+            {
+              "type": "fill",
+              "color": "{color.dark.bg}"
+            },
+            {
+              "type": "fill",
+              "color": "{color.dark.surface}"
+            },
+            {
+              "type": "disc",
+              "right": 78,
+              "top": 34,
+              "radius": 112,
+              "fade": 28,
+              "color": "{color.sky.night.moon}"
+            },
+            {
+              "type": "disc",
+              "right": 130,
+              "top": 114,
+              "radius": 138,
+              "fade": 28,
+              "color": "{color.sky.night.moon-halo}"
+            }
+          ]
+        },
+        "description": "origin/v3:src/utils/sky.ts skyScene, dark, no tint: the night surface over the ground, with the moon's light"
+      },
+      "maghrib": {
+        "value": {
+          "layers": [
+            {
+              "type": "fill",
+              "color": "{color.dark.bg}"
+            },
+            {
+              "type": "linear",
+              "angle": 150,
+              "stops": [
+                [
+                  "{color.dark.surface}",
+                  0
+                ],
+                [
+                  "{color.phase.maghrib.night.to}",
+                  1
+                ]
+              ]
+            },
+            {
+              "type": "disc",
+              "right": 78,
+              "top": 34,
+              "radius": 112,
+              "fade": 28,
+              "color": "{color.sky.night.moon}"
+            },
+            {
+              "type": "disc",
+              "right": 130,
+              "top": 114,
+              "radius": 138,
+              "fade": 28,
+              "color": "{color.sky.night.moon-halo}"
+            }
+          ]
+        },
+        "description": "origin/v3:src/utils/sky.ts skyScene, dark, PHASE_GRADIENTS.maghrib.dark"
+      },
+      "dawn": {
+        "value": {
+          "layers": [
+            {
+              "type": "fill",
+              "color": "{color.dark.bg}"
+            },
+            {
+              "type": "linear",
+              "angle": 160,
+              "stops": [
+                [
+                  "{color.dark.surface}",
+                  0
+                ],
+                [
+                  "{color.sky.night.dawn}",
+                  1
+                ]
+              ]
+            },
+            {
+              "type": "disc",
+              "right": 78,
+              "top": 34,
+              "radius": 112,
+              "fade": 28,
+              "color": "{color.sky.night.moon}"
+            },
+            {
+              "type": "disc",
+              "right": 130,
+              "top": 114,
+              "radius": 138,
+              "fade": 28,
+              "color": "{color.sky.night.moon-halo}"
+            }
+          ]
+        },
+        "description": "Night Dawn: the night surface fading to a faint dawn tint, as the app draws night Maghrib. Departs from origin/v3; see docs/differences-from-app.md."
+      },
+      "asr": {
+        "value": {
+          "layers": [
+            {
+              "type": "fill",
+              "color": "{color.dark.bg}"
+            },
+            {
+              "type": "fill",
+              "color": "{color.dark.surface}"
+            },
+            {
+              "type": "ellipse",
+              "cx": 0.72,
+              "cy": 0.35,
+              "rx": 1.2,
+              "ry": 0.72,
+              "stops": [
+                [
+                  "{color.sky.night.asr-glow.0}",
+                  0
+                ],
+                [
+                  "{color.sky.night.asr-glow.70}",
+                  0.7
+                ]
+              ]
+            },
+            {
+              "type": "disc",
+              "right": 78,
+              "top": 34,
+              "radius": 112,
+              "fade": 28,
+              "color": "{color.sky.night.moon}"
+            },
+            {
+              "type": "disc",
+              "right": 130,
+              "top": 114,
+              "radius": 138,
+              "fade": 28,
+              "color": "{color.sky.night.moon-halo}"
+            }
+          ]
+        },
+        "description": "The night sky at Asr: the night surface with a low gold light and the moon's light. Departs from origin/v3; see docs/differences-from-app.md."
+      },
+      "wide": {
+        "plain": {
+          "value": {
+            "layers": [
+              {
+                "type": "fill",
+                "color": "{color.dark.bg}"
+              },
+              {
+                "type": "fill",
+                "color": "{color.dark.surface}"
+              },
+              {
+                "type": "disc",
+                "right": 78,
+                "top": 34,
+                "radius": 112,
+                "fade": 28,
+                "color": "{color.sky.night.moon}"
+              },
+              {
+                "type": "disc",
+                "right": 130,
+                "top": 114,
+                "radius": 138,
+                "fade": 28,
+                "color": "{color.sky.night.moon-halo}"
+              }
+            ]
+          },
+          "description": "The night sky has no edge wash, so the wide sky is the same as the default."
+        },
+        "dawn": {
+          "value": {
+            "layers": [
+              {
+                "type": "fill",
+                "color": "{color.dark.bg}"
+              },
+              {
+                "type": "linear",
+                "angle": 160,
+                "stops": [
+                  [
+                    "{color.dark.surface}",
+                    0
+                  ],
+                  [
+                    "{color.sky.night.dawn}",
+                    1
+                  ]
+                ]
+              },
+              {
+                "type": "disc",
+                "right": 78,
+                "top": 34,
+                "radius": 112,
+                "fade": 28,
+                "color": "{color.sky.night.moon}"
+              },
+              {
+                "type": "disc",
+                "right": 130,
+                "top": 114,
+                "radius": 138,
+                "fade": 28,
+                "color": "{color.sky.night.moon-halo}"
+              }
+            ]
+          },
+          "description": "The night sky has no edge wash, so the wide sky is the same as the default."
+        },
+        "asr": {
+          "value": {
+            "layers": [
+              {
+                "type": "fill",
+                "color": "{color.dark.bg}"
+              },
+              {
+                "type": "fill",
+                "color": "{color.dark.surface}"
+              },
+              {
+                "type": "ellipse",
+                "cx": 0.72,
+                "cy": 0.35,
+                "rx": 1.2,
+                "ry": 0.72,
+                "stops": [
+                  [
+                    "{color.sky.night.asr-glow.0}",
+                    0
+                  ],
+                  [
+                    "{color.sky.night.asr-glow.70}",
+                    0.7
+                  ]
+                ]
+              },
+              {
+                "type": "disc",
+                "right": 78,
+                "top": 34,
+                "radius": 112,
+                "fade": 28,
+                "color": "{color.sky.night.moon}"
+              },
+              {
+                "type": "disc",
+                "right": 130,
+                "top": 114,
+                "radius": 138,
+                "fade": 28,
+                "color": "{color.sky.night.moon-halo}"
+              }
+            ]
+          },
+          "description": "The night sky at Asr: the night surface with a low gold light and the moon's light. Departs from origin/v3; see docs/differences-from-app.md."
+        },
+        "maghrib": {
+          "value": {
+            "layers": [
+              {
+                "type": "fill",
+                "color": "{color.dark.bg}"
+              },
+              {
+                "type": "linear",
+                "angle": 150,
+                "stops": [
+                  [
+                    "{color.dark.surface}",
+                    0
+                  ],
+                  [
+                    "{color.phase.maghrib.night.to}",
+                    1
+                  ]
+                ]
+              },
+              {
+                "type": "disc",
+                "right": 78,
+                "top": 34,
+                "radius": 112,
+                "fade": 28,
+                "color": "{color.sky.night.moon}"
+              },
+              {
+                "type": "disc",
+                "right": 130,
+                "top": 114,
+                "radius": 138,
+                "fade": 28,
+                "color": "{color.sky.night.moon-halo}"
+              }
+            ]
+          },
+          "description": "The night sky has no edge wash, so the wide sky is the same as the default."
+        }
+      }
+    },
+    "shadow": {
+      "e1": {
+        "value": "{shadow.dark.e1}"
+      },
+      "e2": {
+        "value": "{shadow.dark.e2}"
+      },
+      "e3": {
+        "value": "{shadow.dark.e3}"
+      },
+      "contact": {
+        "value": "{shadow.dark.contact}"
+      },
+      "glow-card": {
+        "value": "0 10px 24px {color.dark.accent-glow}",
+        "description": "origin/v3:src/constants/Elevation.ts accentGlowShadow"
+      },
+      "glow-button": {
+        "value": "0 8px 20px {color.dark.accent-glow}",
+        "description": "origin/v3:src/components/ui/button/index.tsx useButtonShadow"
+      }
+    }
+  }
+}

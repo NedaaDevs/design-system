@@ -1,0 +1,772 @@
+{
+  "theme": {
+    "name": "light",
+    "brightness": "light",
+    "description": "Day: NEDAA_LIGHT from origin/v3:src/constants/Palette.ts mapped to roles, with the changes listed in docs/differences-from-app.md."
+  },
+  "semantic": {
+    "color": {
+      "ground": {
+        "value": "{color.light.bg}"
+      },
+      "ink": {
+        "value": "{color.light.fg}"
+      },
+      "ink-muted": {
+        "value": "{color.light.muted}"
+      },
+      "ink-muted-on-sky": {
+        "value": "{color.light.muted-sky}"
+      },
+      "ink-on-accent": {
+        "value": "{color.light.bg}",
+        "description": "The sky colour, as the app's primary button inks its label."
+      },
+      "accent": {
+        "value": "{color.light.accent}"
+      },
+      "accent-text": {
+        "value": "{color.light.accent-text}"
+      },
+      "accent-soft": {
+        "value": "{color.light.accent-soft}"
+      },
+      "accent-tint": {
+        "value": "{color.light.accent-tint}"
+      },
+      "accent-edge": {
+        "value": "{color.light.accent-edge}"
+      },
+      "accent-line": {
+        "value": "{color.light.accent-line}"
+      },
+      "accent-ring": {
+        "value": "{color.light.accent-ring}"
+      },
+      "accent-glow": {
+        "value": "{color.light.accent-glow}"
+      },
+      "surface": {
+        "value": "{color.light.surface-glass}"
+      },
+      "surface-quiet": {
+        "value": "{color.light.surface-quiet}"
+      },
+      "surface-float": {
+        "value": "{color.light.surface-float}"
+      },
+      "surface-raised": {
+        "value": "{color.light.raised}"
+      },
+      "surface-field": {
+        "value": "{color.light.surface}"
+      },
+      "surface-lifted": {
+        "value": "{color.light.surface2}"
+      },
+      "surface-lifted-soft": {
+        "value": "{color.light.surface2-soft}"
+      },
+      "panel": {
+        "value": "{color.light.panel}"
+      },
+      "bar": {
+        "value": "{color.light.bar}"
+      },
+      "highlight": {
+        "value": "{color.light.highlight}"
+      },
+      "hairline": {
+        "value": "{color.light.hairline}"
+      },
+      "border": {
+        "value": "{color.light.border}"
+      },
+      "focus": {
+        "value": "{color.light.accent-text}",
+        "description": "The app's palette names border for focus rings; border measures under 3:1 on the sky, so the web's focus ring takes accent-text. Awaits the owner's approval."
+      },
+      "pressed": {
+        "value": "{color.light.pressed}"
+      },
+      "quiet-tint": {
+        "value": "{color.light.quiet-tint}"
+      },
+      "tile": {
+        "value": "{color.light.tile}"
+      },
+      "track": {
+        "value": "{color.light.track}"
+      },
+      "handle": {
+        "value": "{color.light.handle}"
+      },
+      "thumb": {
+        "value": "{color.light.thumb}"
+      },
+      "trail": {
+        "value": "{color.light.trail}"
+      },
+      "scrim": {
+        "value": "{color.light.scrim}"
+      },
+      "shadow": {
+        "value": "{color.light.shadow}"
+      },
+      "success": {
+        "value": "{color.light.success}"
+      },
+      "success-tint": {
+        "value": "{color.light.success-tint}"
+      },
+      "warn": {
+        "value": "{color.light.warn}"
+      },
+      "warn-tint": {
+        "value": "{color.light.warn-tint}"
+      },
+      "danger": {
+        "value": "{color.light.danger}"
+      },
+      "danger-tint": {
+        "value": "{color.light.danger-tint}"
+      },
+      "danger-edge": {
+        "value": "{color.light.danger-edge}"
+      },
+      "skyline": {
+        "value": "{color.skyline.day}",
+        "description": "Awaiting the owner's approval. Reuses the app's place-hero skyline value, origin/v3:src/constants/Palette.ts PLACE_HERO_PAINT."
+      },
+      "field-border": {
+        "value": "{color.light.field-border}"
+      }
+    },
+    "sky": {
+      "plain": {
+        "value": {
+          "layers": [
+            {
+              "type": "fill",
+              "color": "{color.light.bg}"
+            },
+            {
+              "type": "linear",
+              "angle": 180,
+              "stops": [
+                [
+                  "{color.sky.day.base.0}",
+                  0
+                ],
+                [
+                  "{color.sky.day.base.42}",
+                  0.42
+                ],
+                [
+                  "{color.sky.day.base.74}",
+                  0.74
+                ],
+                [
+                  "{color.sky.day.base.100}",
+                  1
+                ]
+              ]
+            },
+            {
+              "type": "ellipse",
+              "cx": 0.72,
+              "cy": -0.1,
+              "rx": 1.2,
+              "ry": 0.72,
+              "stops": [
+                [
+                  "{color.sky.day.glow.0}",
+                  0
+                ],
+                [
+                  "{color.sky.day.glow.44}",
+                  0.44
+                ],
+                [
+                  "{color.sky.day.glow.70}",
+                  0.7
+                ]
+              ]
+            },
+            {
+              "type": "ellipse",
+              "cx": 0.06,
+              "cy": 1.06,
+              "rx": 0.95,
+              "ry": 0.62,
+              "stops": [
+                [
+                  "{color.sky.day.horizon.0}",
+                  0
+                ],
+                [
+                  "{color.sky.day.horizon.58}",
+                  0.58
+                ]
+              ]
+            },
+            {
+              "type": "wash",
+              "stops": [
+                [
+                  "{color.sky.day.edge-wash.0}",
+                  0
+                ],
+                [
+                  "{color.sky.day.edge-wash.12}",
+                  0.12
+                ],
+                [
+                  "{color.sky.day.edge-wash.34}",
+                  0.34
+                ],
+                [
+                  "{color.sky.day.edge-wash.64}",
+                  0.64
+                ],
+                [
+                  "{color.sky.day.edge-wash.80}",
+                  0.8
+                ],
+                [
+                  "{color.sky.day.edge-wash.96}",
+                  0.96
+                ]
+              ]
+            }
+          ]
+        },
+        "description": "origin/v3:src/utils/sky.ts skyScene, light, no tint, with a lighter top stop. Departs from origin/v3; see docs/differences-from-app.md."
+      },
+      "dawn": {
+        "value": {
+          "layers": [
+            {
+              "type": "fill",
+              "color": "{color.light.bg}"
+            },
+            {
+              "type": "linear",
+              "angle": 180,
+              "stops": [
+                [
+                  "{color.sky.dawn.base.0}",
+                  0
+                ],
+                [
+                  "{color.sky.dawn.base.42}",
+                  0.42
+                ],
+                [
+                  "{color.sky.dawn.base.74}",
+                  0.74
+                ],
+                [
+                  "{color.sky.dawn.base.100}",
+                  1
+                ]
+              ]
+            },
+            {
+              "type": "ellipse",
+              "cx": 0.06,
+              "cy": 1.06,
+              "rx": 0.95,
+              "ry": 0.62,
+              "stops": [
+                [
+                  "{color.sky.day.horizon.0}",
+                  0
+                ],
+                [
+                  "{color.sky.day.horizon.58}",
+                  0.58
+                ]
+              ]
+            },
+            {
+              "type": "wash",
+              "stops": [
+                [
+                  "{color.sky.day.edge-wash.0}",
+                  0
+                ],
+                [
+                  "{color.sky.day.edge-wash.12}",
+                  0.12
+                ],
+                [
+                  "{color.sky.day.edge-wash.34}",
+                  0.34
+                ],
+                [
+                  "{color.sky.day.edge-wash.64}",
+                  0.64
+                ],
+                [
+                  "{color.sky.day.edge-wash.80}",
+                  0.8
+                ],
+                [
+                  "{color.sky.day.edge-wash.96}",
+                  0.96
+                ]
+              ]
+            }
+          ]
+        },
+        "description": "Dawn: an opaque base, cool and pale with first warmth low down. Replaces the app's tint over tintGround. Departs from origin/v3; see docs/differences-from-app.md."
+      },
+      "asr": {
+        "value": {
+          "layers": [
+            {
+              "type": "fill",
+              "color": "{color.light.bg}"
+            },
+            {
+              "type": "linear",
+              "angle": 180,
+              "stops": [
+                [
+                  "{color.sky.asr.base.0}",
+                  0
+                ],
+                [
+                  "{color.sky.asr.base.42}",
+                  0.42
+                ],
+                [
+                  "{color.sky.asr.base.74}",
+                  0.74
+                ],
+                [
+                  "{color.sky.asr.base.100}",
+                  1
+                ]
+              ]
+            },
+            {
+              "type": "ellipse",
+              "cx": 0.72,
+              "cy": 0.35,
+              "rx": 1.2,
+              "ry": 0.72,
+              "stops": [
+                [
+                  "{color.sky.asr.glow.0}",
+                  0
+                ],
+                [
+                  "{color.sky.asr.glow.44}",
+                  0.44
+                ],
+                [
+                  "{color.sky.asr.glow.70}",
+                  0.7
+                ]
+              ]
+            },
+            {
+              "type": "ellipse",
+              "cx": 0.06,
+              "cy": 1.06,
+              "rx": 0.95,
+              "ry": 0.62,
+              "stops": [
+                [
+                  "{color.sky.day.horizon.0}",
+                  0
+                ],
+                [
+                  "{color.sky.day.horizon.58}",
+                  0.58
+                ]
+              ]
+            },
+            {
+              "type": "wash",
+              "stops": [
+                [
+                  "{color.sky.day.edge-wash.0}",
+                  0
+                ],
+                [
+                  "{color.sky.day.edge-wash.12}",
+                  0.12
+                ],
+                [
+                  "{color.sky.day.edge-wash.34}",
+                  0.34
+                ],
+                [
+                  "{color.sky.day.edge-wash.64}",
+                  0.64
+                ],
+                [
+                  "{color.sky.day.edge-wash.80}",
+                  0.8
+                ],
+                [
+                  "{color.sky.day.edge-wash.96}",
+                  0.96
+                ]
+              ]
+            }
+          ]
+        },
+        "description": "Asr: an opaque blue base with a gold light low in the sky. Replaces the app's tint over tintGround. Departs from origin/v3; see docs/differences-from-app.md."
+      },
+      "maghrib": {
+        "value": {
+          "layers": [
+            {
+              "type": "fill",
+              "color": "{color.light.bg}"
+            },
+            {
+              "type": "linear",
+              "angle": 180,
+              "stops": [
+                [
+                  "{color.sky.maghrib.base.0}",
+                  0
+                ],
+                [
+                  "{color.sky.maghrib.base.42}",
+                  0.42
+                ],
+                [
+                  "{color.sky.maghrib.base.74}",
+                  0.74
+                ],
+                [
+                  "{color.sky.maghrib.base.100}",
+                  1
+                ]
+              ]
+            },
+            {
+              "type": "ellipse",
+              "cx": 0.06,
+              "cy": 1.06,
+              "rx": 0.95,
+              "ry": 0.62,
+              "stops": [
+                [
+                  "{color.sky.day.horizon.0}",
+                  0
+                ],
+                [
+                  "{color.sky.day.horizon.58}",
+                  0.58
+                ]
+              ]
+            },
+            {
+              "type": "wash",
+              "stops": [
+                [
+                  "{color.sky.day.edge-wash.0}",
+                  0
+                ],
+                [
+                  "{color.sky.day.edge-wash.12}",
+                  0.12
+                ],
+                [
+                  "{color.sky.day.edge-wash.34}",
+                  0.34
+                ],
+                [
+                  "{color.sky.day.edge-wash.64}",
+                  0.64
+                ],
+                [
+                  "{color.sky.day.edge-wash.80}",
+                  0.8
+                ],
+                [
+                  "{color.sky.day.edge-wash.96}",
+                  0.96
+                ]
+              ]
+            }
+          ]
+        },
+        "description": "Maghrib: an opaque base from violet to rose to peach. Replaces the app's tint over tintGround. Departs from origin/v3; see docs/differences-from-app.md."
+      },
+      "wide": {
+        "plain": {
+          "value": {
+            "layers": [
+              {
+                "type": "fill",
+                "color": "{color.light.bg}"
+              },
+              {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  [
+                    "{color.sky.day.base.0}",
+                    0
+                  ],
+                  [
+                    "{color.sky.day.base.42}",
+                    0.42
+                  ],
+                  [
+                    "{color.sky.day.base.74}",
+                    0.74
+                  ],
+                  [
+                    "{color.sky.day.base.100}",
+                    1
+                  ]
+                ]
+              },
+              {
+                "type": "ellipse",
+                "cx": 0.72,
+                "cy": -0.1,
+                "rx": 1.2,
+                "ry": 0.72,
+                "stops": [
+                  [
+                    "{color.sky.day.glow.0}",
+                    0
+                  ],
+                  [
+                    "{color.sky.day.glow.44}",
+                    0.44
+                  ],
+                  [
+                    "{color.sky.day.glow.70}",
+                    0.7
+                  ]
+                ]
+              },
+              {
+                "type": "ellipse",
+                "cx": 0.06,
+                "cy": 1.06,
+                "rx": 0.95,
+                "ry": 0.62,
+                "stops": [
+                  [
+                    "{color.sky.day.horizon.0}",
+                    0
+                  ],
+                  [
+                    "{color.sky.day.horizon.58}",
+                    0.58
+                  ]
+                ]
+              }
+            ]
+          },
+          "description": "The plain day sky without its edge wash, for wide pages. Awaiting the owner's approval."
+        },
+        "dawn": {
+          "value": {
+            "layers": [
+              {
+                "type": "fill",
+                "color": "{color.light.bg}"
+              },
+              {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  [
+                    "{color.sky.dawn.base.0}",
+                    0
+                  ],
+                  [
+                    "{color.sky.dawn.base.42}",
+                    0.42
+                  ],
+                  [
+                    "{color.sky.dawn.base.74}",
+                    0.74
+                  ],
+                  [
+                    "{color.sky.dawn.base.100}",
+                    1
+                  ]
+                ]
+              },
+              {
+                "type": "ellipse",
+                "cx": 0.06,
+                "cy": 1.06,
+                "rx": 0.95,
+                "ry": 0.62,
+                "stops": [
+                  [
+                    "{color.sky.day.horizon.0}",
+                    0
+                  ],
+                  [
+                    "{color.sky.day.horizon.58}",
+                    0.58
+                  ]
+                ]
+              }
+            ]
+          },
+          "description": "Dawn: an opaque base, cool and pale with first warmth low down. Replaces the app's tint over tintGround. No edge wash, for wide pages. Awaiting the owner's approval."
+        },
+        "asr": {
+          "value": {
+            "layers": [
+              {
+                "type": "fill",
+                "color": "{color.light.bg}"
+              },
+              {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  [
+                    "{color.sky.asr.base.0}",
+                    0
+                  ],
+                  [
+                    "{color.sky.asr.base.42}",
+                    0.42
+                  ],
+                  [
+                    "{color.sky.asr.base.74}",
+                    0.74
+                  ],
+                  [
+                    "{color.sky.asr.base.100}",
+                    1
+                  ]
+                ]
+              },
+              {
+                "type": "ellipse",
+                "cx": 0.72,
+                "cy": 0.35,
+                "rx": 1.2,
+                "ry": 0.72,
+                "stops": [
+                  [
+                    "{color.sky.asr.glow.0}",
+                    0
+                  ],
+                  [
+                    "{color.sky.asr.glow.44}",
+                    0.44
+                  ],
+                  [
+                    "{color.sky.asr.glow.70}",
+                    0.7
+                  ]
+                ]
+              },
+              {
+                "type": "ellipse",
+                "cx": 0.06,
+                "cy": 1.06,
+                "rx": 0.95,
+                "ry": 0.62,
+                "stops": [
+                  [
+                    "{color.sky.day.horizon.0}",
+                    0
+                  ],
+                  [
+                    "{color.sky.day.horizon.58}",
+                    0.58
+                  ]
+                ]
+              }
+            ]
+          },
+          "description": "Asr: an opaque blue base with a gold light low in the sky. Replaces the app's tint over tintGround. No edge wash, for wide pages. Awaiting the owner's approval."
+        },
+        "maghrib": {
+          "value": {
+            "layers": [
+              {
+                "type": "fill",
+                "color": "{color.light.bg}"
+              },
+              {
+                "type": "linear",
+                "angle": 180,
+                "stops": [
+                  [
+                    "{color.sky.maghrib.base.0}",
+                    0
+                  ],
+                  [
+                    "{color.sky.maghrib.base.42}",
+                    0.42
+                  ],
+                  [
+                    "{color.sky.maghrib.base.74}",
+                    0.74
+                  ],
+                  [
+                    "{color.sky.maghrib.base.100}",
+                    1
+                  ]
+                ]
+              },
+              {
+                "type": "ellipse",
+                "cx": 0.06,
+                "cy": 1.06,
+                "rx": 0.95,
+                "ry": 0.62,
+                "stops": [
+                  [
+                    "{color.sky.day.horizon.0}",
+                    0
+                  ],
+                  [
+                    "{color.sky.day.horizon.58}",
+                    0.58
+                  ]
+                ]
+              }
+            ]
+          },
+          "description": "Maghrib: an opaque base from violet to rose to peach. Replaces the app's tint over tintGround. No edge wash, for wide pages. Awaiting the owner's approval."
+        }
+      }
+    },
+    "shadow": {
+      "e1": {
+        "value": "{shadow.light.e1}"
+      },
+      "e2": {
+        "value": "{shadow.light.e2}"
+      },
+      "e3": {
+        "value": "{shadow.light.e3}"
+      },
+      "contact": {
+        "value": "{shadow.light.contact}"
+      },
+      "glow-card": {
+        "value": "0 10px 24px {color.light.accent-glow}",
+        "description": "origin/v3:src/constants/Elevation.ts accentGlowShadow"
+      },
+      "glow-button": {
+        "value": "0 8px 20px {color.light.accent-glow}",
+        "description": "origin/v3:src/components/ui/button/index.tsx useButtonShadow"
+      }
+    }
+  }
+}

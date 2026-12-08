@@ -1,0 +1,63 @@
+{
+  "script": {
+    "name": "arabic",
+    "languages": ["ar", "ur"],
+    "description": "Arabic and Urdu. origin/v3:src/constants/Fonts.ts ARABIC_FACES and FONT_MAPPINGS."
+  },
+  "font": {
+    "family": {
+      "value": "\"IBM Plex Sans Arabic\", sans-serif",
+      "description": "origin/v3:src/constants/Fonts.ts ARABIC_FACES. The face carries Latin glyphs, so mixed text needs no second family."
+    },
+    "letter-spacing": {
+      "value": "{font.letter-spacing.none}",
+      "description": "Always 0. Any tracking pulls connected letters apart."
+    },
+    "quran": {
+      "value": null,
+      "description": "Quran text is never set in Plex. It takes the Quran text font the app ships with; this system does not choose that font."
+    }
+  },
+  "line-height": {
+    "page-display": {
+      "value": "1.3em",
+      "description": "Never under 1.3 for display text."
+    },
+    "page-title": {
+      "value": "1.3em",
+      "description": "Never under 1.3 for display text."
+    },
+    "display": {
+      "value": "max({font.line-height.10-5}, 1.3em)",
+      "description": "Never under 1.3 for display text. Floor from DESIGN.md, The Loose Line Rule."
+    },
+    "figure": {
+      "value": "max({font.line-height.8-5}, 1.3em)",
+      "description": "Never under 1.3 for display text; the code's 40 on 32 is 1.25, so the floor wins."
+    },
+    "heading": {
+      "value": "max({font.line-height.7-5}, 1.3em)",
+      "description": "Never under 1.3 for display text."
+    },
+    "headline": {
+      "value": "max({font.line-height.6-5}, 1.3em)",
+      "description": "Never under 1.3 for display text."
+    },
+    "body": {
+      "value": "max({font.line-height.4}, 1.5em)",
+      "description": "Never under 1.5 for body text. Floor from DESIGN.md, The Loose Line Rule."
+    },
+    "label": {
+      "value": "max({font.line-height.3-75}, 1.5em)",
+      "description": "Never under 1.5 below display size; the code's 21 on 15 is 1.4, so the floor wins."
+    },
+    "helper": {
+      "value": "max({font.line-height.2-75}, 1.5em)",
+      "description": "Never under 1.5 below display size."
+    },
+    "vowelled": {
+      "value": "1.85",
+      "description": "Fully vowelled text, such as athkar. DESIGN.md Typography, Body."
+    }
+  }
+}
