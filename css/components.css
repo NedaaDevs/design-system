@@ -559,3 +559,260 @@
     transition: opacity var(--nedaa-motion-reduced-fade) linear;
   }
 }
+
+/*
+ * Sky pieces for a website page: the moon, night falling over the horizon,
+ * and the timelapse between the two themes. Each awaits the owner's approval.
+ */
+
+/* Moon: a disc with tonight's lit part. The script draws the lit path. It
+   sits at the right edge in both directions, in the night sky's moonlight. */
+.nedaa-moon {
+  position: absolute;
+  top: var(--nedaa-moon-offset-block);
+  right: var(--nedaa-moon-offset-edge);
+  inline-size: var(--nedaa-moon-size);
+  block-size: var(--nedaa-moon-size);
+  rotate: var(--nedaa-moon-tilt);
+  pointer-events: none;
+}
+
+.nedaa-moon__disc {
+  fill: var(--nedaa-moon-disc);
+}
+
+.nedaa-moon__lit {
+  fill: var(--nedaa-moon-lit);
+}
+
+[data-theme="light"] .nedaa-moon {
+  display: none;
+}
+
+.nedaa-stars {
+  transform-origin: 88% 6%;
+}
+
+/* Lapse: a sky layer that carries its own theme, so a day sky can show while
+   the page is still dark. Set data-on to show it, data-slow for a long fade,
+   data-now for none. */
+.nedaa-lapse {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--nedaa-sky);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity var(--nedaa-lapse-step) var(--nedaa-lapse-ease);
+}
+
+.nedaa-lapse[data-on] {
+  opacity: 1;
+}
+
+.nedaa-lapse[data-slow] {
+  transition-duration: calc(var(--nedaa-lapse-step) * 2);
+}
+
+.nedaa-lapse[data-now] {
+  transition: none;
+}
+
+/* Sun: shown only while the timelapse runs. The track moves it across, the
+   sun itself moves up or down, so the path is an arc. */
+.nedaa-sun-track {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  translate: 72vw 0;
+}
+
+.nedaa-sun {
+  position: absolute;
+  top: 0;
+  left: 0;
+  inline-size: var(--nedaa-sun-size);
+  aspect-ratio: 1;
+  margin: calc(var(--nedaa-sun-size) / -2);
+  border-radius: 50%;
+  background: radial-gradient(circle, var(--nedaa-sun-core) 0 22%, var(--nedaa-sun-halo) 24%, transparent 68%);
+  translate: 0 -40vh;
+}
+
+@keyframes nedaa-sun-across-set {
+  from { translate: 72vw 0; }
+  to { translate: 40vw 0; }
+}
+
+@keyframes nedaa-sun-down {
+  from { translate: 0 -12vh; }
+  to { translate: 0 112vh; }
+}
+
+@keyframes nedaa-sun-across-rise {
+  from { translate: 14vw 0; }
+  to { translate: 72vw 0; }
+}
+
+@keyframes nedaa-sun-up {
+  from { translate: 0 112vh; }
+  to { translate: 0 -40vh; }
+}
+
+@keyframes nedaa-stars-in {
+  from { rotate: var(--nedaa-lapse-star-turn); }
+  to { rotate: 0deg; }
+}
+
+@keyframes nedaa-stars-out {
+  to { rotate: calc(var(--nedaa-lapse-star-turn) * -1); opacity: 0; }
+}
+
+@keyframes nedaa-moon-rise {
+  from { translate: -12vw 46vh; opacity: 0; }
+  to { translate: 0 0; opacity: 1; }
+}
+
+@keyframes nedaa-moon-set {
+  to { translate: 12vw 46vh; opacity: 0; }
+}
+
+/* The timelapse's hours, set on the root as data-lapse. To night: dusk, then
+   night. To day: late, then dawn. */
+[data-lapse="dusk"] .nedaa-sun-track {
+  animation: nedaa-sun-across-set calc(var(--nedaa-lapse-step) * 2) linear both;
+}
+
+[data-lapse="dusk"] .nedaa-sun {
+  animation: nedaa-sun-down calc(var(--nedaa-lapse-step) * 2) cubic-bezier(0.45, 0, 1, 0.75) both;
+}
+
+[data-lapse="night"] .nedaa-stars {
+  animation: nedaa-stars-in calc(var(--nedaa-lapse-step) * 3) var(--nedaa-motion-ease-sheet) both;
+}
+
+[data-lapse="night"] .nedaa-moon {
+  animation: nedaa-moon-rise calc(var(--nedaa-lapse-step) * 3) var(--nedaa-motion-ease-sheet) both;
+}
+
+[data-lapse="late"] .nedaa-stars {
+  animation: nedaa-stars-out calc(var(--nedaa-lapse-step) * 1.5) var(--nedaa-lapse-ease) forwards;
+}
+
+[data-lapse="late"] .nedaa-moon {
+  animation: nedaa-moon-set calc(var(--nedaa-lapse-step) * 1.5) var(--nedaa-lapse-ease) forwards;
+}
+
+[data-lapse="late"] .nedaa-skyline__window {
+  opacity: 0;
+  transition: opacity var(--nedaa-lapse-step) var(--nedaa-lapse-ease);
+}
+
+[data-lapse="dawn"] .nedaa-sun-track {
+  animation: nedaa-sun-across-rise calc(var(--nedaa-lapse-step) * 3.5) linear both;
+}
+
+[data-lapse="dawn"] .nedaa-sun {
+  animation: nedaa-sun-up calc(var(--nedaa-lapse-step) * 3.5) cubic-bezier(0, 0.35, 0.5, 1) both;
+}
+
+[data-lapse]::view-transition-old(root),
+[data-lapse]::view-transition-new(root) {
+  animation-duration: var(--nedaa-lapse-step);
+  animation-timing-function: var(--nedaa-lapse-ease);
+}
+
+/* Night falls over a horizon: the stars come out, the moon lifts, then the
+   windows light one by one. Set data-motion on the root when motion is
+   allowed, and data-lit on the horizon once it is in view. Without
+   data-motion everything is simply there. */
+@media (prefers-reduced-motion: no-preference) {
+  [data-motion] .nedaa-stars {
+    opacity: 0;
+    transition: opacity var(--nedaa-motion-sky) var(--nedaa-motion-ease-in-out) var(--nedaa-motion-dissolve);
+  }
+
+  [data-motion] [data-lit] .nedaa-stars {
+    opacity: var(--nedaa-skyline-star-opacity);
+  }
+
+  [data-motion] .nedaa-moon {
+    opacity: 0;
+    translate: 0 var(--nedaa-moon-rise-distance);
+    transition:
+      opacity var(--nedaa-motion-sky) var(--nedaa-motion-ease-in-out),
+      translate calc(var(--nedaa-motion-sky) * 2) var(--nedaa-motion-ease-sheet);
+  }
+
+  [data-motion] [data-lit] .nedaa-moon {
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  [data-motion] .nedaa-skyline__window {
+    opacity: 0;
+    transition: opacity var(--nedaa-motion-sky) var(--nedaa-motion-ease-in-out);
+    transition-delay: calc(var(--nedaa-motion-sky) + var(--i, 0) * var(--nedaa-skyline-window-stagger));
+  }
+
+  [data-motion] [data-lit] .nedaa-skyline__window {
+    opacity: 1;
+  }
+}
+
+/* Link list: a few named things on the sky, each with one line. A name that
+   leads somewhere is a link; one that does not is plain text. */
+.nedaa-linklist {
+  display: grid;
+  column-gap: var(--nedaa-linklist-column-gap);
+  inline-size: 100%;
+  max-inline-size: var(--nedaa-linklist-max-width);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.nedaa-linklist__row {
+  display: grid;
+  align-content: center;
+  gap: var(--nedaa-space-tight);
+  box-sizing: border-box;
+  min-block-size: var(--nedaa-linklist-min-height);
+  padding-block: var(--nedaa-linklist-padding-block);
+  border-block-start: 1px solid var(--nedaa-linklist-separator);
+}
+
+.nedaa-linklist__name {
+  justify-self: start;
+  color: var(--nedaa-linklist-name-ink);
+  font-size: var(--nedaa-linklist-name-size);
+  font-weight: var(--nedaa-linklist-name-weight);
+  line-height: var(--nedaa-linklist-name-line-height);
+}
+
+a.nedaa-linklist__name {
+  color: var(--nedaa-linklist-name-link-ink);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.25em;
+  border-radius: var(--nedaa-radius-chip);
+}
+
+a.nedaa-linklist__name:focus-visible {
+  outline: var(--nedaa-linklist-focus-width) solid var(--nedaa-linklist-focus-ring);
+  outline-offset: var(--nedaa-linklist-focus-width);
+}
+
+.nedaa-linklist__note {
+  margin: 0;
+  color: var(--nedaa-linklist-note-ink);
+  font-size: var(--nedaa-linklist-note-size);
+  line-height: var(--nedaa-linklist-note-line-height);
+}
+
+@media (min-width: 35rem) {
+  .nedaa-linklist {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

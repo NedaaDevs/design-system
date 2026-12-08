@@ -337,6 +337,10 @@
     },
     "facts-line-height": {
       "value": "{line-height.label}"
+    },
+    "rise-distance": {
+      "value": "{space.section}",
+      "description": "How far the copy lifts as it enters. Awaiting the owner's approval."
     }
   },
   "skyline": {
@@ -354,6 +358,113 @@
     },
     "min-width": {
       "value": "{size.column}"
+    },
+    "window-stagger": {
+      "value": "{motion.dissolve}",
+      "description": "The pause between one window lighting and the next. Awaiting the owner's approval."
+    }
+  },
+  "moon": {
+    "size": {
+      "value": "{size.target}",
+      "description": "The moon's disc. Awaiting the owner's approval."
+    },
+    "offset-block": {
+      "value": "calc({size.target} * 2)",
+      "description": "From the top of the screen; it sits in the night sky's moonlight. Awaiting the owner's approval."
+    },
+    "offset-edge": {
+      "value": "calc({size.target} * 2.5)",
+      "description": "From the right edge, where the night sky token places its moonlight. Awaiting the owner's approval."
+    },
+    "tilt": {
+      "value": "28deg",
+      "description": "The lit limb leans as it does in the evening sky. Awaiting the owner's approval."
+    },
+    "disc": {
+      "value": "{color.quiet-tint}",
+      "description": "The unlit disc. Awaiting the owner's approval."
+    },
+    "lit": {
+      "value": "{color.ink}",
+      "description": "The lit part. Awaiting the owner's approval."
+    },
+    "rise-distance": {
+      "value": "{space.section}",
+      "description": "How far the moon lifts as it appears. Awaiting the owner's approval."
+    }
+  },
+  "lapse": {
+    "step": {
+      "value": "calc({motion.sky} * 0.75)",
+      "description": "One hour of the timelapse between day and night. Awaiting the owner's approval."
+    },
+    "ease": {
+      "value": "{motion.ease-in-out}"
+    },
+    "star-turn": {
+      "value": "22deg",
+      "description": "How far the stars wheel as night falls or lifts. Awaiting the owner's approval."
+    }
+  },
+  "sun": {
+    "size": {
+      "value": "calc({size.target} * 4)",
+      "description": "The sun with its halo, in the timelapse only. Awaiting the owner's approval."
+    },
+    "core": {
+      "value": "{color.thumb}"
+    },
+    "halo": {
+      "value": "{color.trail}"
+    }
+  },
+  "linklist": {
+    "max-width": {
+      "value": "{size.page}",
+      "description": "A short list of named things on the sky, each with one line. Awaiting the owner's approval."
+    },
+    "column-gap": {
+      "value": "{space.gutter-wide}"
+    },
+    "separator": {
+      "value": "{color.hairline}"
+    },
+    "padding-block": {
+      "value": "{space.group}"
+    },
+    "min-height": {
+      "value": "{size.row}"
+    },
+    "name-ink": {
+      "value": "{color.ink}"
+    },
+    "name-link-ink": {
+      "value": "{color.accent-text}"
+    },
+    "name-size": {
+      "value": "{type.headline.size}"
+    },
+    "name-weight": {
+      "value": "{type.headline.weight}"
+    },
+    "name-line-height": {
+      "value": "{line-height.headline}"
+    },
+    "note-ink": {
+      "value": "{color.ink-muted-on-sky}"
+    },
+    "note-size": {
+      "value": "{type.body.size}"
+    },
+    "note-line-height": {
+      "value": "{line-height.body}"
+    },
+    "focus-ring": {
+      "value": "{color.focus}"
+    },
+    "focus-width": {
+      "value": "{size.focus-width}"
     }
   }
 }

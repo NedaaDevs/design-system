@@ -18,6 +18,10 @@ owner's approval" in its token's description. None adds a new colour.
 | feature block, Screen and Framed shot | `page-title` type, drop shadow in `color.shadow` | One feature per screen; the screenshots already carry a phone frame. |
 | button hover | a wash of `color.pressed` | The app has no pointer hover. |
 | `.nedaa-ground__next` | a second sky layer | Lets a page fade to another hour's sky as it scrolls. |
+| moon | `size.target` disc, `quiet-tint` with the lit part in `ink`, tilted 28deg | The night sky of a website's first screen shows the moon in its real phase. |
+| night falls | stars, then the moon, then the windows one by one | The first screen's entrance at night. |
+| timelapse (`lapse.*`, `sun.*`) | steps of 0.75 x `motion.sky`; a sun in `thumb` and `trail` | Changing theme plays the hours between day and night instead of a cut. |
+| link list | `headline` names over one `body` line, hairlines between | One screen that names what else the app has. |
 
 ## Open, with no value yet
 

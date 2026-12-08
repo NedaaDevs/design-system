@@ -22,7 +22,7 @@ Node 20 or later. Nothing to install.
 | --- | --- |
 | `tokens/` | Primitive, semantic and component tokens; a light and a dark theme; Latin and Arabic script tokens. |
 | `scripts/` | The build, the contrast check and a local server. |
-| `css/components.css` | Button, link, input, header, feature block, horizon and skyline. |
+| `css/components.css` | Button, link, input, header, feature block, horizon, skyline, sky pieces and link list. |
 | `assets/` | The skyline drawing. |
 | `reference/` | The reference page. |
 | `docs/` | Principles, foundations, accessibility, right to left, differences from the app, and one page per component. |
