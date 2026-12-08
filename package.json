@@ -1,0 +1,25 @@
+{
+  "name": "@nedaa/design-system",
+  "version": "0.1.0",
+  "description": "Tokens and component styles for the Nedaa app and website.",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tokens.css": "./dist/tokens.css",
+    "./components.css": "./css/components.css",
+    "./theme/light.json": "./dist/theme/light.json",
+    "./theme/dark.json": "./dist/theme/dark.json"
+  },
+  "files": [
+    "dist",
+    "css"
+  ],
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/check-contrast.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

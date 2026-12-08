@@ -1,0 +1,879 @@
+{
+  "theme": {
+    "name": "light",
+    "brightness": "light",
+    "description": "Day: NEDAA_LIGHT from origin/v3:src/constants/Palette.ts mapped to roles, with the changes listed in docs/differences-from-app.md."
+  },
+  "semantic": {
+    "color.ground": "#D8EBF6",
+    "color.ink": "#081D36",
+    "color.ink-muted": "#3B596E",
+    "color.ink-muted-on-sky": "#18364A",
+    "color.ink-on-accent": "#D8EBF6",
+    "color.accent": "#005372",
+    "color.accent-text": "#00354B",
+    "color.accent-soft": "#D3EDF6",
+    "color.accent-tint": "#0053721F",
+    "color.accent-edge": "#00537285",
+    "color.accent-line": "#00537252",
+    "color.accent-ring": "#00537259",
+    "color.accent-glow": "#0053722E",
+    "color.surface": "#E7F9FFA8",
+    "color.surface-quiet": "#E7F9FF75",
+    "color.surface-float": "#E7F9FFD6",
+    "color.surface-raised": "#E7F9FF",
+    "color.surface-field": "#E7F9FFE6",
+    "color.surface-lifted": "#D9F4FF99",
+    "color.surface-lifted-soft": "#D9F4FF99",
+    "color.panel": "#D9F4FF6B",
+    "color.bar": "#E7F9FFD6",
+    "color.highlight": "#FFFFFF8C",
+    "color.hairline": "#081D3614",
+    "color.border": "#A1C4D5",
+    "color.focus": "#00354B",
+    "color.pressed": "#081D3612",
+    "color.quiet-tint": "#081D3612",
+    "color.tile": "#C4E8F6",
+    "color.track": "#081D362E",
+    "color.handle": "#081D3647",
+    "color.thumb": "#FCFCFC",
+    "color.trail": "#FFFFFFCC",
+    "color.scrim": "#0C17236B",
+    "color.shadow": "#0717273D",
+    "color.success": "#196C40",
+    "color.success-tint": "#05793724",
+    "color.warn": "#9F6B1E",
+    "color.warn-tint": "#9F6B1E24",
+    "color.danger": "#A13834",
+    "color.danger-tint": "#A138341F",
+    "color.danger-edge": "#A1383480",
+    "color.skyline": "#003D4540",
+    "color.field-border": "#698CA0",
+    "sky.plain": {
+      "css": "linear-gradient(var(--nedaa-reading-angle), #8378A624 0%, #BDA3C91F 12%, #FCFCFC00 34%, #FCFCFC00 64%, #D28DA724 80%, #424A7329 96%), radial-gradient(95% 62% at 6% 106%, #C0F3F36B 0%, #CAF1F200 58%), radial-gradient(120% 72% at 72% -10%, #FFF8D67A 0%, #FFF3D233 44%, #FEF3D600 70%), linear-gradient(180deg, #70B0F1 0%, #6BB3F1 42%, #74BFF2 74%, #7AC8F5 100%), linear-gradient(#D8EBF6, #D8EBF6)",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#D8EBF6"
+        },
+        {
+          "type": "linear",
+          "angle": 180,
+          "stops": [
+            [
+              "#70B0F1",
+              0
+            ],
+            [
+              "#6BB3F1",
+              0.42
+            ],
+            [
+              "#74BFF2",
+              0.74
+            ],
+            [
+              "#7AC8F5",
+              1
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.72,
+          "cy": -0.1,
+          "rx": 1.2,
+          "ry": 0.72,
+          "stops": [
+            [
+              "#FFF8D67A",
+              0
+            ],
+            [
+              "#FFF3D233",
+              0.44
+            ],
+            [
+              "#FEF3D600",
+              0.7
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.06,
+          "cy": 1.06,
+          "rx": 0.95,
+          "ry": 0.62,
+          "stops": [
+            [
+              "#C0F3F36B",
+              0
+            ],
+            [
+              "#CAF1F200",
+              0.58
+            ]
+          ]
+        },
+        {
+          "type": "wash",
+          "stops": [
+            [
+              "#8378A624",
+              0
+            ],
+            [
+              "#BDA3C91F",
+              0.12
+            ],
+            [
+              "#FCFCFC00",
+              0.34
+            ],
+            [
+              "#FCFCFC00",
+              0.64
+            ],
+            [
+              "#D28DA724",
+              0.8
+            ],
+            [
+              "#424A7329",
+              0.96
+            ]
+          ]
+        }
+      ]
+    },
+    "sky.dawn": {
+      "css": "linear-gradient(var(--nedaa-reading-angle), #8378A624 0%, #BDA3C91F 12%, #FCFCFC00 34%, #FCFCFC00 64%, #D28DA724 80%, #424A7329 96%), radial-gradient(95% 62% at 6% 106%, #C0F3F36B 0%, #CAF1F200 58%), linear-gradient(180deg, #9ABDEB 0%, #B8C6EF 42%, #E3CAE9 74%, #FDD4BE 100%), linear-gradient(#D8EBF6, #D8EBF6)",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#D8EBF6"
+        },
+        {
+          "type": "linear",
+          "angle": 180,
+          "stops": [
+            [
+              "#9ABDEB",
+              0
+            ],
+            [
+              "#B8C6EF",
+              0.42
+            ],
+            [
+              "#E3CAE9",
+              0.74
+            ],
+            [
+              "#FDD4BE",
+              1
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.06,
+          "cy": 1.06,
+          "rx": 0.95,
+          "ry": 0.62,
+          "stops": [
+            [
+              "#C0F3F36B",
+              0
+            ],
+            [
+              "#CAF1F200",
+              0.58
+            ]
+          ]
+        },
+        {
+          "type": "wash",
+          "stops": [
+            [
+              "#8378A624",
+              0
+            ],
+            [
+              "#BDA3C91F",
+              0.12
+            ],
+            [
+              "#FCFCFC00",
+              0.34
+            ],
+            [
+              "#FCFCFC00",
+              0.64
+            ],
+            [
+              "#D28DA724",
+              0.8
+            ],
+            [
+              "#424A7329",
+              0.96
+            ]
+          ]
+        }
+      ]
+    },
+    "sky.asr": {
+      "css": "linear-gradient(var(--nedaa-reading-angle), #8378A624 0%, #BDA3C91F 12%, #FCFCFC00 34%, #FCFCFC00 64%, #D28DA724 80%, #424A7329 96%), radial-gradient(95% 62% at 6% 106%, #C0F3F36B 0%, #CAF1F200 58%), radial-gradient(120% 72% at 72% 35%, #FFD98899 0%, #F7DBA138 44%, #F7DBA100 70%), linear-gradient(180deg, #72AFE8 0%, #7BB8E9 42%, #8AC7EA 74%, #9BD5E8 100%), linear-gradient(#D8EBF6, #D8EBF6)",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#D8EBF6"
+        },
+        {
+          "type": "linear",
+          "angle": 180,
+          "stops": [
+            [
+              "#72AFE8",
+              0
+            ],
+            [
+              "#7BB8E9",
+              0.42
+            ],
+            [
+              "#8AC7EA",
+              0.74
+            ],
+            [
+              "#9BD5E8",
+              1
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.72,
+          "cy": 0.35,
+          "rx": 1.2,
+          "ry": 0.72,
+          "stops": [
+            [
+              "#FFD98899",
+              0
+            ],
+            [
+              "#F7DBA138",
+              0.44
+            ],
+            [
+              "#F7DBA100",
+              0.7
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.06,
+          "cy": 1.06,
+          "rx": 0.95,
+          "ry": 0.62,
+          "stops": [
+            [
+              "#C0F3F36B",
+              0
+            ],
+            [
+              "#CAF1F200",
+              0.58
+            ]
+          ]
+        },
+        {
+          "type": "wash",
+          "stops": [
+            [
+              "#8378A624",
+              0
+            ],
+            [
+              "#BDA3C91F",
+              0.12
+            ],
+            [
+              "#FCFCFC00",
+              0.34
+            ],
+            [
+              "#FCFCFC00",
+              0.64
+            ],
+            [
+              "#D28DA724",
+              0.8
+            ],
+            [
+              "#424A7329",
+              0.96
+            ]
+          ]
+        }
+      ]
+    },
+    "sky.maghrib": {
+      "css": "linear-gradient(var(--nedaa-reading-angle), #8378A624 0%, #BDA3C91F 12%, #FCFCFC00 34%, #FCFCFC00 64%, #D28DA724 80%, #424A7329 96%), radial-gradient(95% 62% at 6% 106%, #C0F3F36B 0%, #CAF1F200 58%), linear-gradient(180deg, #8CAAEB 0%, #B59FE0 42%, #E8A7CB 74%, #FFC7A1 100%), linear-gradient(#D8EBF6, #D8EBF6)",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#D8EBF6"
+        },
+        {
+          "type": "linear",
+          "angle": 180,
+          "stops": [
+            [
+              "#8CAAEB",
+              0
+            ],
+            [
+              "#B59FE0",
+              0.42
+            ],
+            [
+              "#E8A7CB",
+              0.74
+            ],
+            [
+              "#FFC7A1",
+              1
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.06,
+          "cy": 1.06,
+          "rx": 0.95,
+          "ry": 0.62,
+          "stops": [
+            [
+              "#C0F3F36B",
+              0
+            ],
+            [
+              "#CAF1F200",
+              0.58
+            ]
+          ]
+        },
+        {
+          "type": "wash",
+          "stops": [
+            [
+              "#8378A624",
+              0
+            ],
+            [
+              "#BDA3C91F",
+              0.12
+            ],
+            [
+              "#FCFCFC00",
+              0.34
+            ],
+            [
+              "#FCFCFC00",
+              0.64
+            ],
+            [
+              "#D28DA724",
+              0.8
+            ],
+            [
+              "#424A7329",
+              0.96
+            ]
+          ]
+        }
+      ]
+    },
+    "sky.wide.plain": {
+      "css": "radial-gradient(95% 62% at 6% 106%, #C0F3F36B 0%, #CAF1F200 58%), radial-gradient(120% 72% at 72% -10%, #FFF8D67A 0%, #FFF3D233 44%, #FEF3D600 70%), linear-gradient(180deg, #70B0F1 0%, #6BB3F1 42%, #74BFF2 74%, #7AC8F5 100%), linear-gradient(#D8EBF6, #D8EBF6)",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#D8EBF6"
+        },
+        {
+          "type": "linear",
+          "angle": 180,
+          "stops": [
+            [
+              "#70B0F1",
+              0
+            ],
+            [
+              "#6BB3F1",
+              0.42
+            ],
+            [
+              "#74BFF2",
+              0.74
+            ],
+            [
+              "#7AC8F5",
+              1
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.72,
+          "cy": -0.1,
+          "rx": 1.2,
+          "ry": 0.72,
+          "stops": [
+            [
+              "#FFF8D67A",
+              0
+            ],
+            [
+              "#FFF3D233",
+              0.44
+            ],
+            [
+              "#FEF3D600",
+              0.7
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.06,
+          "cy": 1.06,
+          "rx": 0.95,
+          "ry": 0.62,
+          "stops": [
+            [
+              "#C0F3F36B",
+              0
+            ],
+            [
+              "#CAF1F200",
+              0.58
+            ]
+          ]
+        }
+      ]
+    },
+    "sky.wide.dawn": {
+      "css": "radial-gradient(95% 62% at 6% 106%, #C0F3F36B 0%, #CAF1F200 58%), linear-gradient(180deg, #9ABDEB 0%, #B8C6EF 42%, #E3CAE9 74%, #FDD4BE 100%), linear-gradient(#D8EBF6, #D8EBF6)",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#D8EBF6"
+        },
+        {
+          "type": "linear",
+          "angle": 180,
+          "stops": [
+            [
+              "#9ABDEB",
+              0
+            ],
+            [
+              "#B8C6EF",
+              0.42
+            ],
+            [
+              "#E3CAE9",
+              0.74
+            ],
+            [
+              "#FDD4BE",
+              1
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.06,
+          "cy": 1.06,
+          "rx": 0.95,
+          "ry": 0.62,
+          "stops": [
+            [
+              "#C0F3F36B",
+              0
+            ],
+            [
+              "#CAF1F200",
+              0.58
+            ]
+          ]
+        }
+      ]
+    },
+    "sky.wide.asr": {
+      "css": "radial-gradient(95% 62% at 6% 106%, #C0F3F36B 0%, #CAF1F200 58%), radial-gradient(120% 72% at 72% 35%, #FFD98899 0%, #F7DBA138 44%, #F7DBA100 70%), linear-gradient(180deg, #72AFE8 0%, #7BB8E9 42%, #8AC7EA 74%, #9BD5E8 100%), linear-gradient(#D8EBF6, #D8EBF6)",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#D8EBF6"
+        },
+        {
+          "type": "linear",
+          "angle": 180,
+          "stops": [
+            [
+              "#72AFE8",
+              0
+            ],
+            [
+              "#7BB8E9",
+              0.42
+            ],
+            [
+              "#8AC7EA",
+              0.74
+            ],
+            [
+              "#9BD5E8",
+              1
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.72,
+          "cy": 0.35,
+          "rx": 1.2,
+          "ry": 0.72,
+          "stops": [
+            [
+              "#FFD98899",
+              0
+            ],
+            [
+              "#F7DBA138",
+              0.44
+            ],
+            [
+              "#F7DBA100",
+              0.7
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.06,
+          "cy": 1.06,
+          "rx": 0.95,
+          "ry": 0.62,
+          "stops": [
+            [
+              "#C0F3F36B",
+              0
+            ],
+            [
+              "#CAF1F200",
+              0.58
+            ]
+          ]
+        }
+      ]
+    },
+    "sky.wide.maghrib": {
+      "css": "radial-gradient(95% 62% at 6% 106%, #C0F3F36B 0%, #CAF1F200 58%), linear-gradient(180deg, #8CAAEB 0%, #B59FE0 42%, #E8A7CB 74%, #FFC7A1 100%), linear-gradient(#D8EBF6, #D8EBF6)",
+      "layers": [
+        {
+          "type": "fill",
+          "color": "#D8EBF6"
+        },
+        {
+          "type": "linear",
+          "angle": 180,
+          "stops": [
+            [
+              "#8CAAEB",
+              0
+            ],
+            [
+              "#B59FE0",
+              0.42
+            ],
+            [
+              "#E8A7CB",
+              0.74
+            ],
+            [
+              "#FFC7A1",
+              1
+            ]
+          ]
+        },
+        {
+          "type": "ellipse",
+          "cx": 0.06,
+          "cy": 1.06,
+          "rx": 0.95,
+          "ry": 0.62,
+          "stops": [
+            [
+              "#C0F3F36B",
+              0
+            ],
+            [
+              "#CAF1F200",
+              0.58
+            ]
+          ]
+        }
+      ]
+    },
+    "shadow.e1": "0 1px 2px rgba(7, 23, 39, 0.06), 0 6px 16px rgba(7, 23, 39, 0.06)",
+    "shadow.e2": "0 2px 4px rgba(7, 23, 39, 0.08), 0 12px 32px rgba(7, 23, 39, 0.12)",
+    "shadow.e3": "0 -8px 24px rgba(7, 23, 39, 0.1), 0 -24px 64px rgba(7, 23, 39, 0.18)",
+    "shadow.contact": "0 2px 4px rgba(7, 23, 39, 0.08)",
+    "shadow.glow-card": "0 10px 24px #0053722E",
+    "shadow.glow-button": "0 8px 20px #0053722E",
+    "space.tight": "4px",
+    "space.inline": "8px",
+    "space.stack": "12px",
+    "space.group": "16px",
+    "space.card-pad": "16px",
+    "space.screen": "20px",
+    "space.hero-gap": "22px",
+    "space.section": "24px",
+    "space.inset-control-block": "4px",
+    "space.inset-control-inline": "20px",
+    "space.inset-control-inline-lg": "24px",
+    "space.inset-row-block": "10px",
+    "space.inset-row-inline": "14px",
+    "space.gutter-wide": "64px",
+    "space.screen-block": "80px",
+    "size.target": "44px",
+    "size.target-tab": "56px",
+    "size.control": "50px",
+    "size.control-lg": "56px",
+    "size.row": "56px",
+    "size.focus-width": "2px",
+    "size.column": "600px",
+    "size.page": "1080px",
+    "size.shot-framed": "360px",
+    "radius.chip": "8px",
+    "radius.control": "12px",
+    "radius.card": "16px",
+    "radius.sheet": "18px",
+    "radius.hero": "24px",
+    "radius.pill": "999px",
+    "type.display.size": "40px",
+    "type.display.weight": 600,
+    "type.figure.size": "32px",
+    "type.figure.weight": 600,
+    "type.heading.size": "26px",
+    "type.heading.weight": 700,
+    "type.headline.size": "22px",
+    "type.headline.weight": 600,
+    "type.body.size": "16px",
+    "type.body.weight": 400,
+    "type.label.size": "15px",
+    "type.label.weight": 600,
+    "type.helper.size": "13px",
+    "type.helper.weight": 500,
+    "type.page-title.size": "56px",
+    "type.page-title.weight": 700,
+    "type.page-display.size": "96px",
+    "type.page-display.weight": 700,
+    "motion.press": "80ms",
+    "motion.quick": "160ms",
+    "motion.settle": "220ms",
+    "motion.gentle": "280ms",
+    "motion.dissolve": "350ms",
+    "motion.sky": "720ms",
+    "motion.reduced-fade": "200ms",
+    "motion.ease-sheet": "cubic-bezier(0.32, 0.72, 0, 1)",
+    "motion.ease-in-out": "cubic-bezier(0.42, 0, 0.58, 1)",
+    "opacity.pressed": 0.8,
+    "opacity.disabled": 0.4,
+    "opacity.behind-text": 0.4,
+    "blur.float": "28px",
+    "blur.sheet": "40px",
+    "breakpoint.expanded": "560px"
+  },
+  "component": {
+    "button.height": "50px",
+    "button.height-lg": "56px",
+    "button.padding-block": "4px",
+    "button.padding-inline": "20px",
+    "button.padding-inline-lg": "24px",
+    "button.gap": "8px",
+    "button.radius": "12px",
+    "button.font-size": "15px",
+    "button.font-weight": 600,
+    "button.line-height": "21px",
+    "button.pressed-opacity": 0.8,
+    "button.disabled-opacity": 0.4,
+    "button.press-duration": "80ms",
+    "button.primary.fill": "#005372",
+    "button.primary.ink": "#D8EBF6",
+    "button.primary.glow": "0 8px 20px #0053722E",
+    "button.outline.fill": "#E7F9FFA8",
+    "button.outline.ink": "#081D36",
+    "button.outline.ring": "#081D3614",
+    "button.outline.edge": "#FFFFFF8C",
+    "button.focus-ring": "#00354B",
+    "button.focus-width": "2px",
+    "button.hover-tint": "#081D3612",
+    "link.min-height": "44px",
+    "link.padding-inline": "8px",
+    "link.ink-accent": "#00354B",
+    "link.ink-quiet": "#081D36",
+    "link.font-weight": 600,
+    "link.focus-ring": "#00354B",
+    "link.focus-width": "2px",
+    "header.height": "56px",
+    "header.padding-inline": "20px",
+    "header.gap": "16px",
+    "header.fill": "#E7F9FFD6",
+    "header.blur": "28px",
+    "header.edge": "#081D3614",
+    "header.shadow": "0 2px 4px rgba(7, 23, 39, 0.08), 0 12px 32px rgba(7, 23, 39, 0.12)",
+    "header.radius": "999px",
+    "header.max-width": "600px",
+    "header.brand-size": "22px",
+    "header.brand-weight": 600,
+    "header.brand-ink": "#081D36",
+    "feature.gap": "24px",
+    "feature.text-gap": "12px",
+    "feature.label-size": "13px",
+    "feature.label-weight": 500,
+    "feature.label-line-height": "20px",
+    "feature.label-ink": "#00354B",
+    "feature.headline-size": "26px",
+    "feature.headline-weight": 700,
+    "feature.headline-line-height": "34px",
+    "feature.headline-ink": "#081D36",
+    "feature.explanation-size": "16px",
+    "feature.explanation-line-height": "24px",
+    "feature.explanation-ink": "#18364A",
+    "feature.facts-fill": "#E7F9FFA8",
+    "feature.facts-radius": "16px",
+    "feature.facts-edge": "#FFFFFF8C",
+    "feature.facts-shadow": "0 1px 2px rgba(7, 23, 39, 0.06), 0 6px 16px rgba(7, 23, 39, 0.06)",
+    "feature.fact-min-height": "56px",
+    "feature.fact-padding-block": "10px",
+    "feature.fact-padding-inline": "14px",
+    "feature.fact-separator": "#081D3614",
+    "feature.fact-ink": "#081D36",
+    "feature.fact-size": "16px",
+    "feature.fact-line-height": "24px",
+    "feature.fact-mark": "#005372",
+    "feature.shot-radius": "24px",
+    "feature.shot-ring": "#081D3614",
+    "feature.shot-shadow": "0 1px 2px rgba(7, 23, 39, 0.06), 0 6px 16px rgba(7, 23, 39, 0.06)",
+    "feature.text-max-width": "600px",
+    "feature.two-column-from": "560px",
+    "feature.shot-framed-max-width": "360px",
+    "feature.shot-framed-shadow": "#0717273D",
+    "feature.screen-headline-size": "56px",
+    "feature.screen-headline-min-size": "26px",
+    "feature.screen-headline-line-height": "1.1em",
+    "feature.screen-explanation-size": "22px",
+    "feature.screen-explanation-line-height": "30px",
+    "feature.screen-max-width": "1080px",
+    "feature.screen-gap": "64px",
+    "feature.screen-text-gap": "24px",
+    "feature.screen-padding-block": "80px",
+    "input.height": "50px",
+    "input.padding-inline": "14px",
+    "input.radius": "12px",
+    "input.fill": "#E7F9FFE6",
+    "input.ink": "#081D36",
+    "input.edge": "#698CA0",
+    "input.label-gap": "4px",
+    "input.label-size": "15px",
+    "input.label-weight": 600,
+    "input.font-size": "16px",
+    "input.focus-ring": "#00354B",
+    "input.focus-width": "2px",
+    "horizon.headline-size": "96px",
+    "horizon.headline-min-size": "40px",
+    "horizon.headline-weight": 700,
+    "horizon.headline-line-height": "1.05em",
+    "horizon.headline-ink": "#081D36",
+    "horizon.max-width": "1080px",
+    "horizon.row-gap": "24px",
+    "horizon.row-gap-block": "16px",
+    "horizon.facts-ink": "#18364A",
+    "horizon.facts-size": "15px",
+    "horizon.facts-weight": 500,
+    "horizon.facts-line-height": "21px",
+    "horizon.rise-distance": "24px",
+    "skyline.fill": "#003D4540",
+    "skyline.window": "#005372",
+    "skyline.star": "#081D36",
+    "skyline.star-opacity": 0.4,
+    "skyline.min-width": "600px",
+    "skyline.window-stagger": "350ms",
+    "moon.size": "44px",
+    "moon.offset-block": "calc(44px * 2)",
+    "moon.offset-edge": "calc(44px * 2.5)",
+    "moon.tilt": "28deg",
+    "moon.disc": "#081D3612",
+    "moon.lit": "#081D36",
+    "moon.rise-distance": "24px",
+    "lapse.step": "calc(720ms * 0.75)",
+    "lapse.ease": "cubic-bezier(0.42, 0, 0.58, 1)",
+    "lapse.star-turn": "22deg",
+    "sun.size": "calc(44px * 4)",
+    "sun.core": "#FCFCFC",
+    "sun.halo": "#FFFFFFCC",
+    "linklist.max-width": "1080px",
+    "linklist.column-gap": "64px",
+    "linklist.separator": "#081D3614",
+    "linklist.padding-block": "16px",
+    "linklist.min-height": "56px",
+    "linklist.name-ink": "#081D36",
+    "linklist.name-link-ink": "#00354B",
+    "linklist.name-size": "22px",
+    "linklist.name-weight": 600,
+    "linklist.name-line-height": "30px",
+    "linklist.note-ink": "#18364A",
+    "linklist.note-size": "16px",
+    "linklist.note-line-height": "24px",
+    "linklist.focus-ring": "#00354B",
+    "linklist.focus-width": "2px"
+  },
+  "script": {
+    "arabic": {
+      "font.family": "\"IBM Plex Sans Arabic\", sans-serif",
+      "font.letter-spacing": "0",
+      "line-height.page-display": "1.3em",
+      "line-height.page-title": "1.3em",
+      "line-height.display": "max(52px, 1.3em)",
+      "line-height.figure": "max(40px, 1.3em)",
+      "line-height.heading": "max(34px, 1.3em)",
+      "line-height.headline": "max(30px, 1.3em)",
+      "line-height.body": "max(24px, 1.5em)",
+      "line-height.label": "max(21px, 1.5em)",
+      "line-height.helper": "max(20px, 1.5em)",
+      "line-height.vowelled": "1.85"
+    },
+    "latin": {
+      "font.family": "\"IBM Plex Sans\", \"IBM Plex Sans Arabic\", sans-serif",
+      "font.letter-spacing": "0",
+      "line-height.page-display": "1.05em",
+      "line-height.page-title": "1.1em",
+      "line-height.display": "52px",
+      "line-height.figure": "40px",
+      "line-height.heading": "34px",
+      "line-height.headline": "30px",
+      "line-height.body": "24px",
+      "line-height.label": "21px",
+      "line-height.helper": "20px"
+    }
+  }
+}

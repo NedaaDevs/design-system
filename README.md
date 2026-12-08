@@ -16,6 +16,23 @@ Sans Arabic `.woff2` files there, or the page falls back to a system face.
 
 Node 20 or later. Nothing to install.
 
+## Use it in a project
+
+```bash
+bun add github:NedaaDevs/design-system#<tag or commit>
+```
+
+Pin a tag or a commit, so a token change reaches your project when you update
+the pin.
+
+```css
+@import '@nedaa/design-system/tokens.css';
+@import '@nedaa/design-system/components.css';
+```
+
+`@nedaa/design-system/theme/light.json` and `theme/dark.json` hold the same
+values as data, for a project that cannot read CSS variables, such as the app.
+
 ## What is here
 
 | Path | What |
@@ -35,3 +52,5 @@ Node 20 or later. Nothing to install.
    `dist/theme/<theme>.json`.
 3. Run `node scripts/check-contrast.mjs`. It exits non-zero when a pair falls
    under its minimum.
+4. Commit `dist/` with the token change. Projects install the built files from
+   this repository, so a build you do not commit leaves them on the old values.
