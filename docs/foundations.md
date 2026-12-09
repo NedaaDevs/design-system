@@ -67,8 +67,9 @@ against every colour each sky can show.
 | `ink-on-accent` | `accent` | 4.5:1 |
 | `danger` | `surface` | 4.5:1 |
 | `success` | `surface`, `surface-float`, `surface-raised`, and its `success-tint` tile over them | 4.5:1 |
+| `warn` | `surface`, `surface-float`, `surface-raised`, and its `warn-tint` tile over them | 4.5:1 |
 
-`success` is never set on `surface-quiet`: it falls under 4.5:1 there.
+`success` and `warn` are never set on `surface-quiet`: they fall under 4.5:1 there.
 
 `ink-muted` is never set straight on the sky: it loses contrast there. Use
 `ink-muted-on-sky` instead.
@@ -95,8 +96,7 @@ rings and the one glow on a screen.
 ### State
 
 `success`, `warn` and `danger`, each with a `-tint` for a glyph tile. Colour is
-never the only sign of a state: a word or a glyph goes with it. `warn` is not a
-text colour on the day theme.
+never the only sign of a state: a word or a glyph goes with it.
 
 ## Type
 

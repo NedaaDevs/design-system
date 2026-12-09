@@ -112,9 +112,9 @@
         "description": "A success glyph or text colour. Darker than origin/v3 NEDAA_LIGHT.success (#196C40), which falls under 4.5:1 on its tint; see docs/differences-from-app.md."
       },
       "warn": {
-        "value": "#9F6B1E",
-        "oklch": "oklch(57% 0.11 72)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.warn"
+        "value": "#6F4606",
+        "oklch": "oklch(43% 0.09 70)",
+        "description": "A warn glyph or text colour. Darker than origin/v3 NEDAA_LIGHT.warn (#9F6B1E), which falls under 3:1 on its tint; see docs/differences-from-app.md."
       },
       "danger": {
         "value": "#A13834",
@@ -162,9 +162,9 @@
         "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.quietTint. A quiet pill's fill and the segmented choice's sunken track."
       },
       "warn-tint": {
-        "value": "#9F6B1E24",
-        "oklch": "oklch(57% 0.11 72 / .14)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.warnTint. A warn pill's or warn glyph tile's fill."
+        "value": "#6F460624",
+        "oklch": "oklch(43% 0.09 70 / .14)",
+        "description": "A warn pill's or warn glyph tile's fill: the theme's `$warn` at alpha .14. Departs from origin/v3; see docs/differences-from-app.md."
       },
       "success-tint": {
         "value": "#175A3524",

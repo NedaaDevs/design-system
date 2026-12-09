@@ -33,6 +33,8 @@ Maghrib keeps the app's OKLCH mix.
 | `color.success` (day) | `oklch(47% 0.105 155)` `#196C40` | `oklch(41.5% 0.09 155)` `#175A35` | 3.69:1 on its own tile, and 4.43:1 on `surface` with no tile, over the Asr day sky. A lighter tint cannot fix it: the green itself is too light. |
 | `color.success-tint` (day) | `oklch(50.5% 0.137 150.1 / .14)` `#05793724` | `oklch(41.5% 0.09 155 / .14)` `#175A3524` | Built from an older green. Now `success` at alpha .14, the app's rule for a tint. |
 | `color.success-tint` (night) | `oklch(87% 0.136 154.5 / .14)` `#86EFAC24` | `oklch(72% 0.11 175 / .14)` `#4ABBA124` | Same: built from an older green. |
+| `color.warn` (day) | `oklch(57% 0.11 72)` `#9F6B1E` | `oklch(43% 0.09 70)` `#6F4606` | 3.14:1 as text on `surface` and 2.70:1 on its own tile, under even the 3:1 a glyph needs. Now safe as text by day. |
+| `color.warn-tint` (day) | `oklch(57% 0.11 72 / .14)` `#9F6B1E24` | `oklch(43% 0.09 70 / .14)` `#6F460624` | Follows `warn`, at alpha .14. |
 | `color.field-border` (day) | none; inputs use `border` `oklch(80% 0.045 230)` `#A1C4D5` | `oklch(62% 0.05 235)` `#698CA0` | `border` is about 1.6:1 on the field; an input's edge needs 3:1. |
 | `color.field-border` (night) | none; inputs use `border` `oklch(37% 0.055 257)` `#2D415D` | `oklch(52% 0.05 250)` `#536B85` | Same. |
 | `color.focus` | none; the app has no keyboard focus ring | `accent-text` | `border` is too faint to be a ring. |

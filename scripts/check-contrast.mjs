@@ -22,6 +22,8 @@ const PAIRS = [
   { fg: "danger", on: ["surface"], min: TEXT, note: "a danger button's label" },
   { fg: "success", on: SOLID, min: TEXT },
   { fg: "success", on: ["success-tile"], min: TEXT, note: "a success badge or glyph tile" },
+  { fg: "warn", on: SOLID, min: TEXT },
+  { fg: "warn", on: ["warn-tile"], min: TEXT, note: "a warn pill or glyph tile" },
   { fg: "focus", on: ["sky"], min: BOUNDARY },
   { fg: "focus", on: ALL, min: BOUNDARY },
   { fg: "accent", on: ["sky"], min: BOUNDARY, note: "the primary button's fill" },
@@ -55,10 +57,12 @@ for (const { name, label, sky: skyPaths } of RUNS) {
     field: onSky("surface-field"),
     ...Object.fromEntries(ALL.map((s) => [s, onSky(s)])),
   };
-  // A success tile: its tint over any solid surface.
-  grounds["success-tile"] = SOLID.flatMap((s) =>
-    grounds[s].map(({ hex, where }) => ({ hex: over(color("success-tint"), hex), where: `success-tint on ${where}` }))
-  );
+  // A state's tile: its tint over any solid surface.
+  for (const state of ["success", "warn"]) {
+    grounds[`${state}-tile`] = SOLID.flatMap((s) =>
+      grounds[s].map(({ hex, where }) => ({ hex: over(color(`${state}-tint`), hex), where: `${state}-tint on ${where}` }))
+    );
+  }
 
   for (const pair of PAIRS) {
     let worst = null;
