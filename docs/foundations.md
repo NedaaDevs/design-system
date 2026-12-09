@@ -66,6 +66,9 @@ against every colour each sky can show.
 | `accent-text` | the sky; any surface | 4.5:1 |
 | `ink-on-accent` | `accent` | 4.5:1 |
 | `danger` | `surface` | 4.5:1 |
+| `success` | `surface`, `surface-float`, `surface-raised`, and its `success-tint` tile over them | 4.5:1 |
+
+`success` is never set on `surface-quiet`: it falls under 4.5:1 there.
 
 `ink-muted` is never set straight on the sky: it loses contrast there. Use
 `ink-muted-on-sky` instead.

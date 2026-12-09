@@ -20,6 +20,8 @@ const PAIRS = [
   { fg: "accent-text", on: ALL, min: TEXT },
   { fg: "ink-on-accent", on: ["accent"], min: TEXT },
   { fg: "danger", on: ["surface"], min: TEXT, note: "a danger button's label" },
+  { fg: "success", on: SOLID, min: TEXT },
+  { fg: "success", on: ["success-tile"], min: TEXT, note: "a success badge or glyph tile" },
   { fg: "focus", on: ["sky"], min: BOUNDARY },
   { fg: "focus", on: ALL, min: BOUNDARY },
   { fg: "accent", on: ["sky"], min: BOUNDARY, note: "the primary button's fill" },
@@ -53,6 +55,10 @@ for (const { name, label, sky: skyPaths } of RUNS) {
     field: onSky("surface-field"),
     ...Object.fromEntries(ALL.map((s) => [s, onSky(s)])),
   };
+  // A success tile: its tint over any solid surface.
+  grounds["success-tile"] = SOLID.flatMap((s) =>
+    grounds[s].map(({ hex, where }) => ({ hex: over(color("success-tint"), hex), where: `success-tint on ${where}` }))
+  );
 
   for (const pair of PAIRS) {
     let worst = null;

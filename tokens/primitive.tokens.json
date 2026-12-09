@@ -107,9 +107,9 @@
         "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.scrim. The app dimmed behind a sheet: a navy on the ink's hue."
       },
       "success": {
-        "value": "#196C40",
-        "oklch": "oklch(47% 0.105 155)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.success"
+        "value": "#175A35",
+        "oklch": "oklch(41.5% 0.09 155)",
+        "description": "A success glyph or text colour. Darker than origin/v3 NEDAA_LIGHT.success (#196C40), which falls under 4.5:1 on its tint; see docs/differences-from-app.md."
       },
       "warn": {
         "value": "#9F6B1E",
@@ -167,9 +167,9 @@
         "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.warnTint. A warn pill's or warn glyph tile's fill."
       },
       "success-tint": {
-        "value": "#05793724",
-        "oklch": "oklch(50.5% 0.137 150.1 / .14)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_LIGHT.successTint. A success glyph tile's fill: the theme's `$success`, thinned."
+        "value": "#175A3524",
+        "oklch": "oklch(41.5% 0.09 155 / .14)",
+        "description": "A success glyph tile's fill: the theme's `$success` at alpha .14, the app's rule for a tint. Departs from origin/v3; see docs/differences-from-app.md."
       },
       "danger-tint": {
         "value": "#A138341F",
@@ -374,9 +374,9 @@
         "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.warnTint"
       },
       "success-tint": {
-        "value": "#86EFAC24",
-        "oklch": "oklch(87% 0.136 154.5 / .14)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.successTint"
+        "value": "#4ABBA124",
+        "oklch": "oklch(72% 0.11 175 / .14)",
+        "description": "A success glyph tile's fill: the theme's `$success` at alpha .14. Departs from origin/v3; see docs/differences-from-app.md."
       },
       "danger-tint": {
         "value": "#ED8C801F",
