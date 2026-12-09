@@ -156,19 +156,19 @@
             },
             {
               "type": "disc",
-              "right": 78,
-              "top": 34,
-              "radius": 112,
-              "fade": 28,
-              "color": "{color.sky.night.moon}"
-            },
-            {
-              "type": "disc",
               "right": 130,
               "top": 114,
               "radius": 138,
               "fade": 28,
               "color": "{color.sky.night.moon-halo}"
+            },
+            {
+              "type": "disc",
+              "right": 78,
+              "top": 34,
+              "radius": 112,
+              "fade": 28,
+              "color": "{color.sky.night.moon}"
             }
           ]
         },
@@ -197,19 +197,19 @@
             },
             {
               "type": "disc",
-              "right": 78,
-              "top": 34,
-              "radius": 112,
-              "fade": 28,
-              "color": "{color.sky.night.moon}"
-            },
-            {
-              "type": "disc",
               "right": 130,
               "top": 114,
               "radius": 138,
               "fade": 28,
               "color": "{color.sky.night.moon-halo}"
+            },
+            {
+              "type": "disc",
+              "right": 78,
+              "top": 34,
+              "radius": 112,
+              "fade": 28,
+              "color": "{color.sky.night.moon}"
             }
           ]
         },
@@ -238,19 +238,19 @@
             },
             {
               "type": "disc",
-              "right": 78,
-              "top": 34,
-              "radius": 112,
-              "fade": 28,
-              "color": "{color.sky.night.moon}"
-            },
-            {
-              "type": "disc",
               "right": 130,
               "top": 114,
               "radius": 138,
               "fade": 28,
               "color": "{color.sky.night.moon-halo}"
+            },
+            {
+              "type": "disc",
+              "right": 78,
+              "top": 34,
+              "radius": 112,
+              "fade": 28,
+              "color": "{color.sky.night.moon}"
             }
           ]
         },
@@ -286,19 +286,19 @@
             },
             {
               "type": "disc",
-              "right": 78,
-              "top": 34,
-              "radius": 112,
-              "fade": 28,
-              "color": "{color.sky.night.moon}"
-            },
-            {
-              "type": "disc",
               "right": 130,
               "top": 114,
               "radius": 138,
               "fade": 28,
               "color": "{color.sky.night.moon-halo}"
+            },
+            {
+              "type": "disc",
+              "right": 78,
+              "top": 34,
+              "radius": 112,
+              "fade": 28,
+              "color": "{color.sky.night.moon}"
             }
           ]
         },
@@ -318,19 +318,19 @@
               },
               {
                 "type": "disc",
-                "right": 78,
-                "top": 34,
-                "radius": 112,
-                "fade": 28,
-                "color": "{color.sky.night.moon}"
-              },
-              {
-                "type": "disc",
                 "right": 130,
                 "top": 114,
                 "radius": 138,
                 "fade": 28,
                 "color": "{color.sky.night.moon-halo}"
+              },
+              {
+                "type": "disc",
+                "right": 78,
+                "top": 34,
+                "radius": 112,
+                "fade": 28,
+                "color": "{color.sky.night.moon}"
               }
             ]
           },
@@ -359,19 +359,19 @@
               },
               {
                 "type": "disc",
-                "right": 78,
-                "top": 34,
-                "radius": 112,
-                "fade": 28,
-                "color": "{color.sky.night.moon}"
-              },
-              {
-                "type": "disc",
                 "right": 130,
                 "top": 114,
                 "radius": 138,
                 "fade": 28,
                 "color": "{color.sky.night.moon-halo}"
+              },
+              {
+                "type": "disc",
+                "right": 78,
+                "top": 34,
+                "radius": 112,
+                "fade": 28,
+                "color": "{color.sky.night.moon}"
               }
             ]
           },
@@ -407,19 +407,19 @@
               },
               {
                 "type": "disc",
-                "right": 78,
-                "top": 34,
-                "radius": 112,
-                "fade": 28,
-                "color": "{color.sky.night.moon}"
-              },
-              {
-                "type": "disc",
                 "right": 130,
                 "top": 114,
                 "radius": 138,
                 "fade": 28,
                 "color": "{color.sky.night.moon-halo}"
+              },
+              {
+                "type": "disc",
+                "right": 78,
+                "top": 34,
+                "radius": 112,
+                "fade": 28,
+                "color": "{color.sky.night.moon}"
               }
             ]
           },
@@ -448,19 +448,19 @@
               },
               {
                 "type": "disc",
-                "right": 78,
-                "top": 34,
-                "radius": 112,
-                "fade": 28,
-                "color": "{color.sky.night.moon}"
-              },
-              {
-                "type": "disc",
                 "right": 130,
                 "top": 114,
                 "radius": 138,
                 "fade": 28,
                 "color": "{color.sky.night.moon-halo}"
+              },
+              {
+                "type": "disc",
+                "right": 78,
+                "top": 34,
+                "radius": 112,
+                "fade": 28,
+                "color": "{color.sky.night.moon}"
               }
             ]
           },

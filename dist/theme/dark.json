@@ -50,7 +50,7 @@
     "color.skyline": "#00020B8C",
     "color.field-border": "#536B85",
     "sky.plain": {
-      "css": "radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), linear-gradient(#071C3B, #071C3B), linear-gradient(#000103, #000103)",
+      "css": "radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), linear-gradient(#071C3B, #071C3B), linear-gradient(#000103, #000103)",
       "layers": [
         {
           "type": "fill",
@@ -62,24 +62,24 @@
         },
         {
           "type": "disc",
-          "right": 78,
-          "top": 34,
-          "radius": 112,
-          "fade": 28,
-          "color": "#0831718C"
-        },
-        {
-          "type": "disc",
           "right": 130,
           "top": 114,
           "radius": 138,
           "fade": 28,
           "color": "#1F244D3D"
+        },
+        {
+          "type": "disc",
+          "right": 78,
+          "top": 34,
+          "radius": 112,
+          "fade": 28,
+          "color": "#0831718C"
         }
       ]
     },
     "sky.dawn": {
-      "css": "radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), linear-gradient(160deg, #071C3B 0%, #1F2F4E 100%), linear-gradient(#000103, #000103)",
+      "css": "radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), linear-gradient(160deg, #071C3B 0%, #1F2F4E 100%), linear-gradient(#000103, #000103)",
       "layers": [
         {
           "type": "fill",
@@ -101,24 +101,24 @@
         },
         {
           "type": "disc",
-          "right": 78,
-          "top": 34,
-          "radius": 112,
-          "fade": 28,
-          "color": "#0831718C"
-        },
-        {
-          "type": "disc",
           "right": 130,
           "top": 114,
           "radius": 138,
           "fade": 28,
           "color": "#1F244D3D"
+        },
+        {
+          "type": "disc",
+          "right": 78,
+          "top": 34,
+          "radius": 112,
+          "fade": 28,
+          "color": "#0831718C"
         }
       ]
     },
     "sky.asr": {
-      "css": "radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), radial-gradient(120% 72% at 72% 35%, #D8B26024 0%, #D8B26000 70%), linear-gradient(#071C3B, #071C3B), linear-gradient(#000103, #000103)",
+      "css": "radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), radial-gradient(120% 72% at 72% 35%, #D8B26024 0%, #D8B26000 70%), linear-gradient(#071C3B, #071C3B), linear-gradient(#000103, #000103)",
       "layers": [
         {
           "type": "fill",
@@ -147,24 +147,24 @@
         },
         {
           "type": "disc",
-          "right": 78,
-          "top": 34,
-          "radius": 112,
-          "fade": 28,
-          "color": "#0831718C"
-        },
-        {
-          "type": "disc",
           "right": 130,
           "top": 114,
           "radius": 138,
           "fade": 28,
           "color": "#1F244D3D"
+        },
+        {
+          "type": "disc",
+          "right": 78,
+          "top": 34,
+          "radius": 112,
+          "fade": 28,
+          "color": "#0831718C"
         }
       ]
     },
     "sky.maghrib": {
-      "css": "radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), linear-gradient(150deg, #071C3B 0%, #262A52 100%), linear-gradient(#000103, #000103)",
+      "css": "radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), linear-gradient(150deg, #071C3B 0%, #262A52 100%), linear-gradient(#000103, #000103)",
       "layers": [
         {
           "type": "fill",
@@ -186,24 +186,24 @@
         },
         {
           "type": "disc",
-          "right": 78,
-          "top": 34,
-          "radius": 112,
-          "fade": 28,
-          "color": "#0831718C"
-        },
-        {
-          "type": "disc",
           "right": 130,
           "top": 114,
           "radius": 138,
           "fade": 28,
           "color": "#1F244D3D"
+        },
+        {
+          "type": "disc",
+          "right": 78,
+          "top": 34,
+          "radius": 112,
+          "fade": 28,
+          "color": "#0831718C"
         }
       ]
     },
     "sky.wide.plain": {
-      "css": "radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), linear-gradient(#071C3B, #071C3B), linear-gradient(#000103, #000103)",
+      "css": "radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), linear-gradient(#071C3B, #071C3B), linear-gradient(#000103, #000103)",
       "layers": [
         {
           "type": "fill",
@@ -215,24 +215,24 @@
         },
         {
           "type": "disc",
-          "right": 78,
-          "top": 34,
-          "radius": 112,
-          "fade": 28,
-          "color": "#0831718C"
-        },
-        {
-          "type": "disc",
           "right": 130,
           "top": 114,
           "radius": 138,
           "fade": 28,
           "color": "#1F244D3D"
+        },
+        {
+          "type": "disc",
+          "right": 78,
+          "top": 34,
+          "radius": 112,
+          "fade": 28,
+          "color": "#0831718C"
         }
       ]
     },
     "sky.wide.dawn": {
-      "css": "radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), linear-gradient(160deg, #071C3B 0%, #1F2F4E 100%), linear-gradient(#000103, #000103)",
+      "css": "radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), linear-gradient(160deg, #071C3B 0%, #1F2F4E 100%), linear-gradient(#000103, #000103)",
       "layers": [
         {
           "type": "fill",
@@ -254,24 +254,24 @@
         },
         {
           "type": "disc",
-          "right": 78,
-          "top": 34,
-          "radius": 112,
-          "fade": 28,
-          "color": "#0831718C"
-        },
-        {
-          "type": "disc",
           "right": 130,
           "top": 114,
           "radius": 138,
           "fade": 28,
           "color": "#1F244D3D"
+        },
+        {
+          "type": "disc",
+          "right": 78,
+          "top": 34,
+          "radius": 112,
+          "fade": 28,
+          "color": "#0831718C"
         }
       ]
     },
     "sky.wide.asr": {
-      "css": "radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), radial-gradient(120% 72% at 72% 35%, #D8B26024 0%, #D8B26000 70%), linear-gradient(#071C3B, #071C3B), linear-gradient(#000103, #000103)",
+      "css": "radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), radial-gradient(120% 72% at 72% 35%, #D8B26024 0%, #D8B26000 70%), linear-gradient(#071C3B, #071C3B), linear-gradient(#000103, #000103)",
       "layers": [
         {
           "type": "fill",
@@ -300,24 +300,24 @@
         },
         {
           "type": "disc",
-          "right": 78,
-          "top": 34,
-          "radius": 112,
-          "fade": 28,
-          "color": "#0831718C"
-        },
-        {
-          "type": "disc",
           "right": 130,
           "top": 114,
           "radius": 138,
           "fade": 28,
           "color": "#1F244D3D"
+        },
+        {
+          "type": "disc",
+          "right": 78,
+          "top": 34,
+          "radius": 112,
+          "fade": 28,
+          "color": "#0831718C"
         }
       ]
     },
     "sky.wide.maghrib": {
-      "css": "radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), linear-gradient(150deg, #071C3B 0%, #262A52 100%), linear-gradient(#000103, #000103)",
+      "css": "radial-gradient(circle at calc(100% - 78px) 34px, #0831718C 84px, #08317100 140px), radial-gradient(circle at calc(100% - 130px) 114px, #1F244D3D 110px, #1F244D00 166px), linear-gradient(150deg, #071C3B 0%, #262A52 100%), linear-gradient(#000103, #000103)",
       "layers": [
         {
           "type": "fill",
@@ -339,19 +339,19 @@
         },
         {
           "type": "disc",
-          "right": 78,
-          "top": 34,
-          "radius": 112,
-          "fade": 28,
-          "color": "#0831718C"
-        },
-        {
-          "type": "disc",
           "right": 130,
           "top": 114,
           "radius": 138,
           "fade": 28,
           "color": "#1F244D3D"
+        },
+        {
+          "type": "disc",
+          "right": 78,
+          "top": 34,
+          "radius": 112,
+          "fade": 28,
+          "color": "#0831718C"
         }
       ]
     },
