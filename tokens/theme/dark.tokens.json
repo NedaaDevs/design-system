@@ -12,6 +12,9 @@
       "ink": {
         "value": "{color.dark.fg}"
       },
+      "brand-mark": {
+        "value": "{color.dark.fg}"
+      },
       "ink-muted": {
         "value": "{color.dark.muted}"
       },

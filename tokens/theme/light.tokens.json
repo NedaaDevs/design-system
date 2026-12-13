@@ -12,6 +12,9 @@
       "ink": {
         "value": "{color.light.fg}"
       },
+      "brand-mark": {
+        "value": "{color.light.accent}"
+      },
       "ink-muted": {
         "value": "{color.light.muted}"
       },

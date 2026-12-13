@@ -8,6 +8,10 @@
       "value": null,
       "description": "Body text and icons."
     },
+    "brand-mark": {
+      "value": null,
+      "description": "The Nedaa logo on a themed ground."
+    },
     "ink-muted": {
       "value": null,
       "description": "Secondary text on a surface."

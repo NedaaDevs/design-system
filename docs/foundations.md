@@ -93,6 +93,15 @@ relies on them alone to show its edge.
 `accent-line`, `accent-ring` and `accent-glow` are its softer forms for pills,
 rings and the one glow on a screen.
 
+### Brand mark
+
+Use `color.brand-mark` for the Nedaa logo over themed grounds. The day mark
+uses Deep Gulf Teal (`#005372`) on Day Sky (`#D8EBF6`). The night mark uses
+soft white (`#DCEAF2`) on Night Sky (`#000103`). Use the same colours in icon,
+splash, and social image exports. System-tinted icons use the mark as a
+monochrome template. Lamplight Gold (`#DBBB56`) remains the night accent for
+actions, selected states, and the next-prayer ring.
+
 ### State
 
 `success`, `warn` and `danger`, each with a `-tint` for a glyph tile. Colour is

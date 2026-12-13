@@ -12,6 +12,7 @@ const SOLID = ["surface", "surface-float", "surface-raised"];
 // Each role, the grounds docs/foundations.md lets it sit on, and its minimum.
 const PAIRS = [
   { fg: "ink", on: ["sky"], min: TEXT },
+  { fg: "brand-mark", on: ["sky"], min: BOUNDARY },
   { fg: "ink", on: ALL, min: TEXT },
   { fg: "ink-muted", on: SOLID, min: TEXT },
   { fg: "ink-muted-on-sky", on: ["sky"], min: TEXT },

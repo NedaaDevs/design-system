@@ -104,6 +104,7 @@
   color-scheme: light;
   --nedaa-color-ground: #D8EBF6;
   --nedaa-color-ink: #081D36;
+  --nedaa-color-brand-mark: #005372;
   --nedaa-color-ink-muted: #3B596E;
   --nedaa-color-ink-muted-on-sky: #18364A;
   --nedaa-color-ink-on-accent: #D8EBF6;
@@ -167,6 +168,7 @@
   color-scheme: dark;
   --nedaa-color-ground: #000103;
   --nedaa-color-ink: #DCEAF2;
+  --nedaa-color-brand-mark: #DCEAF2;
   --nedaa-color-ink-muted: #93A7BA;
   --nedaa-color-ink-muted-on-sky: #96ABBD;
   --nedaa-color-ink-on-accent: #000103;

@@ -7,6 +7,7 @@
   "semantic": {
     "color.ground": "#D8EBF6",
     "color.ink": "#081D36",
+    "color.brand-mark": "#005372",
     "color.ink-muted": "#3B596E",
     "color.ink-muted-on-sky": "#18364A",
     "color.ink-on-accent": "#D8EBF6",
