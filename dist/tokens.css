@@ -172,14 +172,14 @@
   --nedaa-color-ink-muted: #93A7BA;
   --nedaa-color-ink-muted-on-sky: #96ABBD;
   --nedaa-color-ink-on-accent: #000103;
-  --nedaa-color-accent: #DBBB56;
-  --nedaa-color-accent-text: #DBBB56;
-  --nedaa-color-accent-soft: #423310;
-  --nedaa-color-accent-tint: #DBBB561F;
-  --nedaa-color-accent-edge: #DBBB5685;
-  --nedaa-color-accent-line: #DBBB5652;
-  --nedaa-color-accent-ring: #DBBB5659;
-  --nedaa-color-accent-glow: #DBBB5629;
+  --nedaa-color-accent: #9CCBE6;
+  --nedaa-color-accent-text: #9CCBE6;
+  --nedaa-color-accent-soft: #1C344A;
+  --nedaa-color-accent-tint: #9CCBE61F;
+  --nedaa-color-accent-edge: #9CCBE685;
+  --nedaa-color-accent-line: #9CCBE652;
+  --nedaa-color-accent-ring: #9CCBE659;
+  --nedaa-color-accent-glow: #9CCBE629;
   --nedaa-color-surface: #0D23469E;
   --nedaa-color-surface-quiet: #FFFFFF0F;
   --nedaa-color-surface-float: #071C3BD6;
@@ -192,7 +192,7 @@
   --nedaa-color-highlight: #FFFFFF14;
   --nedaa-color-hairline: #DCEAF21A;
   --nedaa-color-border: #2D415D;
-  --nedaa-color-focus: #DBBB56;
+  --nedaa-color-focus: #9CCBE6;
   --nedaa-color-pressed: #DCEAF214;
   --nedaa-color-quiet-tint: #DCEAF212;
   --nedaa-color-tile: #223653;
@@ -223,8 +223,8 @@
   --nedaa-shadow-e2: 0 2px 4px rgba(0, 0, 2, 0.35), 0 12px 32px rgba(0, 0, 2, 0.45);
   --nedaa-shadow-e3: 0 -8px 24px rgba(0, 0, 2, 0.35), 0 -24px 64px rgba(0, 0, 2, 0.55);
   --nedaa-shadow-contact: 0 2px 4px rgba(0, 0, 2, 0.35);
-  --nedaa-shadow-glow-card: 0 10px 24px #DBBB5629;
-  --nedaa-shadow-glow-button: 0 8px 20px #DBBB5629;
+  --nedaa-shadow-glow-card: 0 10px 24px #9CCBE629;
+  --nedaa-shadow-glow-button: 0 8px 20px #9CCBE629;
   --nedaa-sky: var(--nedaa-sky-plain);
 }
 

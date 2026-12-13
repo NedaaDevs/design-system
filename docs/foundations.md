@@ -64,6 +64,7 @@ against every colour each sky can show.
 | `ink-muted` | `surface`, `surface-float`, `surface-raised` | 4.5:1 |
 | `ink-muted-on-sky` | the sky; `surface-quiet` | 4.5:1 |
 | `accent-text` | the sky; any surface | 4.5:1 |
+| `accent-text` | `accent-soft` (selected prayer rows) | 4.5:1 |
 | `ink-on-accent` | `accent` | 4.5:1 |
 | `danger` | `surface` | 4.5:1 |
 | `success` | `surface`, `surface-float`, `surface-raised`, and its `success-tint` tile over them | 4.5:1 |
@@ -91,7 +92,9 @@ relies on them alone to show its edge.
 `accent` fills the primary action, chosen states and the next-prayer ring.
 `accent-text` is the accent for words. `accent-tint`, `accent-edge`,
 `accent-line`, `accent-ring` and `accent-glow` are its softer forms for pills,
-rings and the one glow on a screen.
+rings and the one glow on a screen. Deep Gulf Teal serves as the day accent.
+Cool blue (`#9CCBE6`) serves as the night accent for selected prayer rows,
+primary controls and focus indicators. Amber marks warnings.
 
 ### Brand mark
 
@@ -99,8 +102,7 @@ Use `color.brand-mark` for the Nedaa logo over themed grounds. The day mark
 uses Deep Gulf Teal (`#005372`) on Day Sky (`#D8EBF6`). The night mark uses
 soft white (`#DCEAF2`) on Night Sky (`#000103`). Use the same colours in icon,
 splash, and social image exports. System-tinted icons use the mark as a
-monochrome template. Lamplight Gold (`#DBBB56`) remains the night accent for
-actions, selected states, and the next-prayer ring.
+monochrome template.
 
 ### State
 

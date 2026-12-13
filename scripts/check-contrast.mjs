@@ -19,6 +19,7 @@ const PAIRS = [
   { fg: "ink-muted-on-sky", on: ["surface-quiet"], min: TEXT },
   { fg: "accent-text", on: ["sky"], min: TEXT },
   { fg: "accent-text", on: ALL, min: TEXT },
+  { fg: "accent-text", on: ["accent-soft"], min: TEXT },
   { fg: "ink-on-accent", on: ["accent"], min: TEXT },
   { fg: "danger", on: ["surface"], min: TEXT, note: "a danger button's label" },
   { fg: "success", on: SOLID, min: TEXT },
@@ -55,6 +56,7 @@ for (const { name, label, sky: skyPaths } of RUNS) {
   const grounds = {
     sky,
     accent: [{ hex: color("accent"), where: "color.accent" }],
+    "accent-soft": [{ hex: color("accent-soft"), where: "color.accent-soft" }],
     field: onSky("surface-field"),
     ...Object.fromEntries(ALL.map((s) => [s, onSky(s)])),
   };

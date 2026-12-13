@@ -279,9 +279,9 @@
         "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.highlight"
       },
       "accent-glow": {
-        "value": "#DBBB5629",
-        "oklch": "oklch(80% 0.125 92 / .16)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentGlow"
+        "value": "#9CCBE629",
+        "oklch": "oklch(81.8% 0.062 234 / 0.16)",
+        "description": "The night accent at 16% for the next-prayer card or primary action glow."
       },
       "border": {
         "value": "#2D415D",
@@ -289,24 +289,24 @@
         "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.border"
       },
       "accent": {
-        "value": "#DBBB56",
-        "oklch": "oklch(80% 0.125 92)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accent"
+        "value": "#9CCBE6",
+        "oklch": "oklch(81.8% 0.062 234)",
+        "description": "The cool-blue night accent for primary actions and active states."
       },
       "accent-soft": {
-        "value": "#423310",
-        "oklch": "oklch(33% 0.055 85)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentSoft"
+        "value": "#1C344A",
+        "oklch": "oklch(31.6% 0.050 248)",
+        "description": "The opaque cool-blue fill behind the next-prayer card or row."
       },
       "accent-edge": {
-        "value": "#DBBB5685",
-        "oklch": "oklch(80% 0.125 92 / .52)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentEdge"
+        "value": "#9CCBE685",
+        "oklch": "oklch(81.8% 0.062 234 / 0.52)",
+        "description": "The night accent at 52% for the outline of a selected pill."
       },
       "accent-line": {
-        "value": "#DBBB5652",
-        "oklch": "oklch(80% 0.125 92 / .32)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentLine"
+        "value": "#9CCBE652",
+        "oklch": "oklch(81.8% 0.062 234 / 0.32)",
+        "description": "The night accent at 32% for a quiet outline, such as an icon ring."
       },
       "scrim": {
         "value": "#0618216B",
@@ -359,9 +359,9 @@
         "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.tile"
       },
       "accent-tint": {
-        "value": "#DBBB561F",
-        "oklch": "oklch(80% 0.125 92 / .12)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentTint"
+        "value": "#9CCBE61F",
+        "oklch": "oklch(81.8% 0.062 234 / 0.12)",
+        "description": "The night accent at 12% for pills and selected tabs."
       },
       "quiet-tint": {
         "value": "#DCEAF212",
@@ -394,14 +394,14 @@
         "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.surfaceQuiet"
       },
       "accent-ring": {
-        "value": "#DBBB5659",
-        "oklch": "oklch(80% 0.125 92 / .35)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentRing"
+        "value": "#9CCBE659",
+        "oklch": "oklch(81.8% 0.062 234 / 0.35)",
+        "description": "The night accent at 35% for the ring inside the next-prayer card."
       },
       "accent-text": {
-        "value": "#DBBB56",
-        "oklch": "oklch(80% 0.125 92)",
-        "description": "origin/v3:src/constants/Palette.ts NEDAA_DARK.accentText. The accent for words; the gold already reads on the night sky."
+        "value": "#9CCBE6",
+        "oklch": "oklch(81.8% 0.062 234)",
+        "description": "Cool-blue ink for links, active labels and prayer times."
       },
       "trail": {
         "value": "#DEE7F299",
